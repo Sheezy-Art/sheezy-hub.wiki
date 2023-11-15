@@ -1,4 +1,4 @@
 .Profile Blocks
 [%collapsible]
 ====
-. link:./profile-blocks/embed[Embed]
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed[Embed]

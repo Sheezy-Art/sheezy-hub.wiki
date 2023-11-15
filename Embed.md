@@ -1,4 +1,4 @@
-_This page is a Work In Progress and does not represent complete functionality._
+_This page is a Work In Progress and does not represent final functionality._
 
 ***
 
