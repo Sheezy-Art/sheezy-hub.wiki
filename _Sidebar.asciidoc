@@ -1,4 +1,6 @@
+= Shortcuts
+
 .Profile Blocks
 [%collapsible]
 ====
-. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed[Embed]
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Profile-Blocks#embed[Embed]
