@@ -33,7 +33,7 @@ Below is a list of all available profile block types.
 
 Custom Content Blocks allow you to create your own mini-site inside a block on your profile. They utilise a basic, sanitised version of HTML. JavaScript, form inputs and CSS Stylesheets are automatically removed upon save - though elements with the `style` attribute are still fully supported. You can also utilise [Tailwind CSS](https://tailwindcss.com) for styling if you like.
 
-These blocks also support the BBCode shortcut format discussed in [Content Editing](#content-editing).
+These blocks also support the [BBCode](#bbcode) shortcut format discussed in [Content Editing](#content-editing).
 
 ### Embed
 
