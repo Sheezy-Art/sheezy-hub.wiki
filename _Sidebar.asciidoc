@@ -1,0 +1,4 @@
+.Profile Blocks
+[%collapsible]
+====
+. link:./profile-blocks/embed[Embed]
