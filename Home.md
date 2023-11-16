@@ -32,16 +32,6 @@ Likewise, adding `-<3` or `-❤️` will **exclude** items you have liked. A han
 
 TODO
 
-#### BBCode
-
-Sheezy utilises a few familiar BBCode shortcuts in Markdown and HTML editors to make embedding key pieces of information easier. Supported tags are as follows:
-
-| BBCode Tag | Example | Effect |
-|-|-|-|
-| `[<artwork-link>]` | `[https://sheezy.art/voidspacer/gallery/old-cerumo]` | Displays the linked artwork's thumbnail |
-| `[@<username>$<persona>]` | `[@thiccmurg$larry]` | Displays a clickable profile photo linking to the specified user's persona, if it exists |
-| `[@<username>]` | `[@DaxDoodles]` | Displays a clickable profile photo linking to the user's account, if it exists |
-
 # Profile Blocks
 
 Profile Blocks allow you to customise your profile by organising it into a grid of small containers that display various elements such as artwork thumbnails, user profile photos, awards, and even custom HTML.
