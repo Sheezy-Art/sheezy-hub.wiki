@@ -17,8 +17,9 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 
 | Format | Example | Effect |
 |-|-|-|
-| `liked`, `<3` or `❤️` | | Will only show items that you have liked
 | `following` or `+` | | Will only show items from artists you follow |
+| `liked`, `<3` or `❤️` | | Will only show items that you have liked
+| `mine` | | Will only show artworks that you have uploaded – this is a shortcut for `@<my-username>` |
 | `@<username>` | `@dorfde` | Will show search items from this user. Can be used multiple times per search |
 | `@<username>$<persona>` | `@thiccmurg$seth` | Will show search items from this persona. Can be used multiple times per search |
 | `#<tag>` | `#cat` | Will show search items matching this tag. Can be used multiple times per search |
