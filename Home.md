@@ -46,6 +46,16 @@ Available artwork types are as follows:
 | `<swf>` | Adobe SWF artworks |
 | `<video>` | Animations, films and video artworks |
 
+## Shuffle
+
+One really fun way of finding new artwork is by using Sheezy's **Shuffle Button**!
+
+<img width="200" alt="Screenshot 2023-11-18 at 21 37 51" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/3a62b1d9-961a-45d5-9991-c46a64f41bbc">
+
+Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and personas, and will even match whatever you type into the search bar!
+
+Want to see some cool One Piece artwork? Type `#onepiece` into the search bar and hit Shuffle. It's that easy!
+
 # Content Editing
 
 TODO
