@@ -17,18 +17,33 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 
 | Format | Example | Effect |
 |-|-|-|
-| `following` or `+` | | Will only show items from artists you follow |
-| `liked`, `<3` or `❤️` | | Will only show items that you have liked
-| `mine` | | Will only show artworks that you have uploaded – this is a shortcut for `@<my-username>` |
-| `@<username>` | `@dorfde` | Will show search items from this user. Can be used multiple times per search |
-| `@<username>$<persona>` | `@thiccmurg$seth` | Will show search items from this persona. Can be used multiple times per search |
-| `#<tag>` | `#cat` | Will show search items matching this tag. Can be used multiple times per search |
+| `following` or `+` | | Will show items from artists you follow |
+| `liked`, `<3` or `❤️` | | Will show items that you have liked
+| `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my-username}` |
+| `@{username}` | `@dorfde` | Will show items from this user. Can be used multiple times per search |
+| `@{username}${persona}` | `@thiccmurg$seth` | Will show items from this persona. Can be used multiple times per search |
+| `#{tag}` | `#cat` | Will show items matching this tag. Can be used multiple times per search |
+| `<{type}>` | `<video>` | Will show items that match the specified artwork type |
 
 All of these formats can be negated by adding a `-` at the start of your search term.
 
 For example - adding `-@nocaps` to your search will **exclude** items created by user 'nocaps'.
 
 Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, or that you have liked. A handy way to find new artwork!
+
+**Note: If you want to search for the literal text 'following', 'liked' or 'mine', you can "escape" search terms by wrapping them in single or double quotes - like so: `<video> @fae_line 'following' the leader`**
+
+Available artwork types are as follows:
+
+| Search Tag | Artwork Type |
+|-|-|
+| `<audio>` | Audio and music artworks |
+| `<game>` | HTML5 game artworks |
+| `<gif>` | Animated GIF artworks |
+| `<image>` | Flat image artworks |
+| `<literature>` | Written word artworks |
+| `<swf>` | Adobe SWF artworks |
+| `<video>` | Animations, films and video artworks |
 
 # Content Editing
 
