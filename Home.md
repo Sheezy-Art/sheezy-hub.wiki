@@ -20,12 +20,12 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 | `following` or `+` | | Will show items from artists you follow |
 | `liked`, `<3` or `❤️` | | Will show items that you have liked
 | `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my-username}` |
-| `#{tag}` | `#cat` | Will show items matching this tag. Can be used multiple times per search |
+| `#{tag}` | `#cat` | Will show items matching this tag |
 | `<{type}>` | `<video>` | Will show items that match the specified artwork type |
 | `@{username}` | `@dorfde` | Will show items from this user. Can be used multiple times per search |
 | `@{username}${persona}` | `@thiccmurg$seth` | Will show items from this persona. Can be used multiple times per search |
 
-All of these formats can be negated by adding a `-` at the start of your search term.
+All of these formats can be negated by adding a `-` at the start of your search term. You can chain search terms together to create limitless and highly specific filters.
 
 For example - adding `-@nocaps` to your search will **exclude** items created by user 'nocaps'.
 
