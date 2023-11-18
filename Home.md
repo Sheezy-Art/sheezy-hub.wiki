@@ -20,6 +20,7 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 | `following` or `+` | | Will show items from artists you follow |
 | `liked`, `<3` or `❤️` | | Will show items that you have liked
 | `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my-username}` |
+| `!{rating}` | `!teen` | Will show items matching this [Maturity Rating](https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Rules%20%26%20Ratings.md#ratings-guide) |
 | `#{tag}` | `#cat` | Will show items matching this tag |
 | `<{type}>` | `<video>` | Will show items that match the specified artwork type |
 | `@{username}` | `@dorfde` | Will show items from this user. Can be used multiple times per search |
