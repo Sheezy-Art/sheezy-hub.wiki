@@ -17,7 +17,8 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 
 | Format | Example | Effect |
 |-|-|-|
-| `<3` or `❤️` | | Will only show items that you have liked
+| `liked`, `<3` or `❤️` | | Will only show items that you have liked
+| `following` or `+` | | Will only show items from artists you follow |
 | `@<username>` | `@dorfde` | Will show search items from this user. Can be used multiple times per search |
 | `@<username>$<persona>` | `@thiccmurg$seth` | Will show search items from this persona. Can be used multiple times per search |
 | `#<tag>` | `#cat` | Will show search items matching this tag. Can be used multiple times per search |
@@ -26,7 +27,7 @@ All of these formats can be negated by adding a `-` at the start of your search 
 
 For example - adding `-@nocaps` to your search will **exclude** items created by user 'nocaps'.
 
-Likewise, adding `-<3` or `-❤️` will **exclude** items you have liked. A handy way to find new artwork!
+Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, and that you have liked. A handy way to find new artwork!
 
 # Content Editing
 
