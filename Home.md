@@ -29,7 +29,7 @@ All of these formats can be negated by adding a `-` at the start of your search 
 
 For example - adding `-@nocaps` to your search will **exclude** items created by user 'nocaps'.
 
-Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, or that you have liked. A handy way to find new artwork!
+Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, or that you have liked. A handy way to find new artworks!
 
 _**Note:** If you want to search for the literal text 'following', 'liked' or 'mine', you can "escape" search terms by wrapping them in single or double quotes - like so: `<video> @fae_line 'following' the leader`_
 
