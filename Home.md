@@ -66,6 +66,8 @@ TODO
 
 Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carrd.co/#masterlist) when posting comments. Tone Indicators are a novel way of expressing some of the deeper meaning behind the words you type.
 
+[<img width="414" alt="Tone Indicators Masterlist" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
+
 # Profile Blocks
 
 Profile Blocks allow you to customise your profile by organising it into a grid of small containers that display various elements such as artwork thumbnails, user profile photos, awards, and even custom HTML.
