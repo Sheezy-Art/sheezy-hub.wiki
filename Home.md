@@ -6,7 +6,9 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
 
 # Index
 - [Search](#search)
+  - [Shuffle](#shuffle)
 - [Content Editing](#content-editing)
+  - [Tone Indicators](#tone-indicators)
 - [Profile Blocks](#profile-blocks)
   - [Custom Content](#custom-content)
   - [Embed](#embed)
@@ -59,6 +61,10 @@ Want to see some cool One Piece artwork? Type `#onepiece` into the search bar an
 # Content Editing
 
 TODO
+
+## Tone Indicators
+
+Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carrd.co/#masterlist) when posting comments. Tone Indicators are a novel way of expressing some of the deeper meaning behind the words you type.
 
 # Profile Blocks
 
