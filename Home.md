@@ -65,7 +65,7 @@ When you send a contact request, your friend will receive a notification with an
 
 #### A Note on Personas
 
-Personas can have their own unique set of friends and followers. These can be between members and other personas. Note, however, that blocking is a user-level action - that is, blocking a user will also block all of their personas.
+Personas can have their own unique set of friends and followers. These can be between members and other personas. Note, however, that blocking and contact requests are user-level actions - that is, blocking a user will also block all of their personas, and personas cannot be sent contact requests.
 
 # Profile Blocks
 
