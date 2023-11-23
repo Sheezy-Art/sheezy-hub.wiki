@@ -57,7 +57,7 @@ When you receive a friend request from someone, you will be given the option to 
 
 Accepting a friend request elevates you both to 'Friends' status - and further unlocks the ability for the two of you to 'Request Contact'.
 
-Dismissing a friend request marks the request as 'acknowledged' and hides the request. The other member will continue to see their request as 'Pending'. You can view your pending or dismissed friend requests on your 'Friends' page.
+Dismissing a friend request will hide it for you. The other member will continue to see their request as 'Pending'. You can view your pending or dismissed friend requests on your 'Friends' page.
 
 #### Request Contact
 
