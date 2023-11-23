@@ -9,6 +9,7 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
   - [Tone Indicators](#tone-indicators)
 - [Friends & Followers](#friends--followers)
   - [The Relationship Flow](#the-relationship-flow)
+  - [Request Contact](#request-contact)
   - [A Note on Personas](#a-note-on-personas)
 - [Profile Blocks](#profile-blocks)
   - [Custom Content](#custom-content)
@@ -54,9 +55,13 @@ Mutual followers unlock the ability to send each other a 'Friend Request'.
 
 When you receive a friend request from someone, you will be given the option to 'Accept' or 'Dismiss' the friendship.
 
-Accepting a friend request elevates you both to 'Friends' status - and further unlocks the ability for the two of you to 'Request Contact Information' from one another.
+Accepting a friend request elevates you both to 'Friends' status - and further unlocks the ability for the two of you to 'Request Contact'.
 
 Dismissing a friend request simply marks the request as 'acknowledged' and takes the relationship no further. The other member will continue to see their request as 'Pending'.
+
+#### Request Contact
+
+When you send a contact request, your friend will receive a notification with an option to 'Accept' or 'Dismiss' the request - if they choose to accept, their chosen contact details will show against their summary in your 'Friends' page. From there, you can get in touch directly.
 
 #### A Note on Personas
 
