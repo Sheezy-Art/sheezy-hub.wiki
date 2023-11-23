@@ -5,68 +5,57 @@ _This wiki is a Work In Progress and does not represent final functionality._
 This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website, but may not cover everything. If you'd like to contribute, please feel free to open a new [Documentation Update Issue](https://github.com/Sheezy-Art/sheezy-hub/issues/new?assignees=&labels=documentation&projects=&template=documentation-update.md&title=%5BDOCS%5D+Documentation+Update...).
 
 # Index
-- [Search](#search)
-  - [Shuffle](#shuffle)
 - [Content Editing](#content-editing)
   - [Tone Indicators](#tone-indicators)
+- Friends & Followers
+  - The Relationship Flow
 - [Profile Blocks](#profile-blocks)
   - [Custom Content](#custom-content)
   - [Embed](#embed)
-
-# Search
-
-Sheezy's search engine utilises some common text patterns to make searching for data quick and painless. You can use the following formats to filter data:
-
-| Format | Example | Effect |
-|-|-|-|
-| `following` or `+` | | Will show items from artists you follow |
-| `liked`, `<3` or `❤️` | | Will show items that you have liked
-| `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my-username}` |
-| `!{rating}` | `!teen` | Will show items matching this [Maturity Rating](https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Rules%20%26%20Ratings.md#ratings-guide) |
-| `#{tag}` | `#cat` | Will show items matching this tag |
-| `<{type}>` | `<video>` | Will show items that match the specified artwork type |
-| `@{username}` | `@dorfde` | Will show items from this user. Can be used multiple times per search |
-| `@{username}${persona}` | `@thiccmurg$seth` | Will show items from this persona. Can be used multiple times per search |
-
-All of these formats can be negated by adding a `-` at the start of your search term. You can chain search terms together to create limitless and highly specific filters.
-
-For example - adding `-@nocaps` to your search will **exclude** items created by user 'nocaps'.
-
-Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, or that you have liked. A handy way to find new artworks!
-
-_**Note:** If you want to search for the literal text 'following', 'liked' or 'mine', you can "escape" search terms by wrapping them in single or double quotes - like so: `<video> @fae_line 'following' the leader`_
-
-Available artwork types are as follows:
-
-| Search Tag | Artwork Type |
-|-|-|
-| `<audio>` | Audio and music artworks |
-| `<game>` | HTML5 game artworks |
-| `<gif>` | Animated GIF artworks |
-| `<image>` | Flat image artworks |
-| `<literature>` | Written word artworks |
-| `<swf>` | Adobe SWF artworks |
-| `<video>` | Animations, films and video artworks |
-
-## Shuffle
-
-One really fun way of finding new artwork is by using Sheezy's **Shuffle Button**!
-
-<img width="200" alt="Screenshot 2023-11-18 at 21 37 51" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/3a62b1d9-961a-45d5-9991-c46a64f41bbc">
-
-Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and personas, and will even match whatever you type into the search bar!
-
-Want to see some cool One Piece artwork? Type `#onepiece` into the search bar and hit Shuffle. It's that easy!
+- [Search](#search)
+  - [Shuffle](#shuffle)
 
 # Content Editing
 
 TODO
 
-## Tone Indicators
+### Tone Indicators
 
 Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carrd.co/#masterlist) when posting comments. Tone Indicators are a novel way of expressing some of the deeper meaning behind the words you type.
 
 [<img width="414" alt="Tone Indicators Masterlist" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
+
+# Friends & Followers
+
+Sheezy has three different types of member relationships - `Friend`, `Follower` and `Blocked`. These should all be fairly self explanatory, but they are not completely separate stages. These relationships 'stack' to build an overarching connection (or disconnection) between yourself and another user.
+
+## The Relationship Flow
+
+### Blocked
+
+When you block a user, they will be unable to view your content or interact with your account in any way, shape or form while they are logged in. It will be as though your account simply ceased to exist on the site.
+
+Blocking a user negates and resets all other forms of user relationship. If you decide to unblock the user later on, you will not be friends or following one another if you were before.
+
+### Follower
+
+When you follow a user, or a user follows you, the sender becomes a 'Follower'. This is the most basic kind of relationship and is one-way.
+
+If you'd prefer that a particular account does not follow you, you can 'Dismiss' a follower. They will still see you in their following list, but will not see your work appear in their activity feed or on their homepage. This can be undone from your 'Friends' page.
+
+### Mutuals
+
+If you get followed by a user and decide to follow them back, the two of you will become 'Mutuals'.
+
+Mutual followers unlock the ability to send each other a 'Friend Request'.
+
+### Friends
+
+When you receive a friend request from someone, you will be given the option to 'Accept' or 'Dismiss' the friendship.
+
+Accepting a friend request elevates you both to 'Friends' status - and further unlocks the ability for the two of you to 'Request Contact Information' from one another.
+
+Dismissing a friend request simply marks the request as 'acknowledged' and takes the relationship no further. The other member will continue to see their request as 'Pending'.
 
 # Profile Blocks
 
@@ -119,3 +108,48 @@ Currently supported services are as follows:
 Note that if you cannot find a service in this list - check whether they offer 'Embed Code'. Bandcamp, for example, offers HTML embed code that you can paste into a [Custom Content](#custom-content) block instead.
 
 If you'd like to request support for a service, please feel free to open a [Feature Request](https://github.com/Sheezy-Art/sheezy-hub/discussions/new?category=feature-requests).
+
+# Search
+
+Sheezy's search engine utilises some common text patterns to make searching for data quick and painless. You can use the following formats to filter data:
+
+| Format | Example | Effect |
+|-|-|-|
+| `following` or `+` | | Will show items from artists you follow |
+| `liked`, `<3` or `❤️` | | Will show items that you have liked
+| `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my-username}` |
+| `!{rating}` | `!teen` | Will show items matching this [Maturity Rating](https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Rules%20%26%20Ratings.md#ratings-guide) |
+| `#{tag}` | `#cat` | Will show items matching this tag |
+| `<{type}>` | `<video>` | Will show items that match the specified artwork type |
+| `@{username}` | `@dorfde` | Will show items from this user. Can be used multiple times per search |
+| `@{username}${persona}` | `@thiccmurg$seth` | Will show items from this persona. Can be used multiple times per search |
+
+All of these formats can be negated by adding a `-` at the start of your search term. You can chain search terms together to create limitless and highly specific filters.
+
+For example - adding `-@nocaps` to your search will **exclude** items created by user 'nocaps'.
+
+Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, or that you have liked. A handy way to find new artworks!
+
+_**Note:** If you want to search for the literal text 'following', 'liked' or 'mine', you can "escape" search terms by wrapping them in single or double quotes - like so: `<video> @fae_line 'following' the leader`_
+
+Available artwork types are as follows:
+
+| Search Tag | Artwork Type |
+|-|-|
+| `<audio>` | Audio and music artworks |
+| `<game>` | HTML5 game artworks |
+| `<gif>` | Animated GIF artworks |
+| `<image>` | Flat image artworks |
+| `<literature>` | Written word artworks |
+| `<swf>` | Adobe SWF artworks |
+| `<video>` | Animations, films and video artworks |
+
+## Shuffle
+
+One really fun way of finding new artwork is by using Sheezy's **Shuffle Button**!
+
+<img width="200" alt="Screenshot 2023-11-18 at 21 37 51" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/3a62b1d9-961a-45d5-9991-c46a64f41bbc">
+
+Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and personas, and will even match whatever you type into the search bar!
+
+Want to see some cool One Piece artwork? Type `#onepiece` into the search bar and hit Shuffle. It's that easy!
