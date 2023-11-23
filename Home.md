@@ -7,8 +7,8 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
 # Index
 - [Content Editing](#content-editing)
   - [Tone Indicators](#tone-indicators)
-- Friends & Followers
-  - The Relationship Flow
+- [Friends & Followers](#friends--followers)
+  - [The Relationship Flow](#the-relationship-flow)
 - [Profile Blocks](#profile-blocks)
   - [Custom Content](#custom-content)
   - [Embed](#embed)
