@@ -9,6 +9,7 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
   - [Tone Indicators](#tone-indicators)
 - [Friends & Followers](#friends--followers)
   - [The Relationship Flow](#the-relationship-flow)
+  - [A Note on Personas](#a-note-on-personas)
 - [Profile Blocks](#profile-blocks)
   - [Custom Content](#custom-content)
   - [Embed](#embed)
@@ -56,6 +57,10 @@ When you receive a friend request from someone, you will be given the option to 
 Accepting a friend request elevates you both to 'Friends' status - and further unlocks the ability for the two of you to 'Request Contact Information' from one another.
 
 Dismissing a friend request simply marks the request as 'acknowledged' and takes the relationship no further. The other member will continue to see their request as 'Pending'.
+
+#### A Note on Personas
+
+Personas can have their own unique set of friends and followers. These can be between members and other personas. Note, however, that blocking is a user-level action - that is, blocking a user will also block all of their personas.
 
 # Profile Blocks
 
