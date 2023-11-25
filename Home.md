@@ -6,6 +6,7 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
 
 # Index
 - [Content Editing](#content-editing)
+  - [Markdown](#markdown)
   - [Tone Indicators](#tone-indicators)
 - [Friends & Followers](#friends--followers)
   - [The Relationship Flow](#the-relationship-flow)
@@ -19,7 +20,19 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
 
 # Content Editing
 
-TODO
+### Markdown
+
+Throughout the site, you will likely encounter the Markdown Editor at some point. This looks like a glorified text area with a 'Preview' pane and a few buttons along its toolbar.
+
+Markdown is a text editing standard that utilises certain special characters to emphasise text in different ways. You can read more about the Markdown editing standard [Here](https://commonmark.org/help/).
+
+Sheezy supplies a few of its own Markdown tags to help you embed information in a description, comment or post.
+
+| Format | Example | Effect |
+|-|-|-|
+| `#{tag}` | `#cat` | Will link to the search page for this particular tag |
+| `@{username}` | `@dorfde` | Will show the specified user's avatar inline |
+| `@{username}${persona}` | `@thiccmurg$seth` | Will show the specified persona's avatar inline |
 
 ### Tone Indicators
 
