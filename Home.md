@@ -134,7 +134,7 @@ If you'd like to request support for a service, please feel free to open a [Feat
 
 # Search
 
-Sheezy's search engine utilises some common text patterns to make searching for data quick and painless. You can use the following formats to filter data:
+Sheezy's search engine utilises some common text patterns to make searching for artworks quick and painless. You can use the following formats to filter data:
 
 | Format | Example | Effect |
 |-|-|-|
@@ -154,7 +154,7 @@ For example - adding `-@nocaps` to your search will **exclude** items created by
 
 Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, or that you have liked. A handy way to find new artworks!
 
-_**Note:** If you want to search for the literal text 'following', 'liked' or 'mine', you can "escape" search terms by wrapping them in single or double quotes - like so: `<video> @fae_line 'following' the leader`_
+_**Note:** If you want to search for literal text within the title or description of an item, you can wrap your search terms in single or double quotes like so: `<image> @fae_line 'a happy pomsom'`. Unescaped search terms will automatically become tags._
 
 Available sort keys are as follows:
 
