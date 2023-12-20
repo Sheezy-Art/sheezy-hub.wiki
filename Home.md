@@ -140,7 +140,7 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 |-|-|-|
 | `following` or `+` | | Will show items from artists you follow |
 | `liked`, `<3` or `❤️` | | Will show items that you have liked
-| `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my-username}` |
+| `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my username}` |
 | `!{rating}` | `!teen` | Will show items matching this [Maturity Rating](https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Rules%20%26%20Ratings.md#ratings-guide) |
 | `#{tag}` | `#cat` | Will show items matching this tag |
 | `>{sort key}` or `<{sort key}` | `>trending` | Will sort items by the given key. `>` is a descending search, `<` is an ascending search |
