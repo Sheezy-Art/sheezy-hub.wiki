@@ -143,6 +143,7 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 | `mine` | | Will show artworks that you have uploaded – this is a shortcut for `@{my-username}` |
 | `!{rating}` | `!teen` | Will show items matching this [Maturity Rating](https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Rules%20%26%20Ratings.md#ratings-guide) |
 | `#{tag}` | `#cat` | Will show items matching this tag |
+| `>{sortkey} | `>trending` | Will sort items by the given key. `>` is a descending search, `<` is an ascending search |
 | `<{type}>` | `<video>` | Will show items that match the specified artwork type |
 | `@{username}` | `@dorfde` | Will show items from this user. Can be used multiple times per search |
 | `@{username}${persona}` | `@thiccmurg$seth` | Will show items from this persona. Can be used multiple times per search |
@@ -154,6 +155,16 @@ For example - adding `-@nocaps` to your search will **exclude** items created by
 Likewise, adding `-following` or `-liked` will **exclude** items from artists you have followed, or that you have liked. A handy way to find new artworks!
 
 _**Note:** If you want to search for the literal text 'following', 'liked' or 'mine', you can "escape" search terms by wrapping them in single or double quotes - like so: `<video> @fae_line 'following' the leader`_
+
+Available sort keys are as follows:
+
+| Sort Key | Effect |
+|-|-|
+| `<date` | Will display the **oldest items** at the top |
+| `>date` | Will display the **newest items** at the top |
+| `>likes` | Will display the most liked items at the top |
+| `>trending` | Will display the currently trending items that match the search terms |
+| `>views` | Will display the most viewed items at the top |
 
 Available artwork types are as follows:
 
