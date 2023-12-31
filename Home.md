@@ -5,6 +5,7 @@ _This wiki is a Work In Progress and does not represent final functionality._
 This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website, but may not cover everything. If you'd like to contribute, please feel free to open a new [Documentation Update Issue](https://github.com/Sheezy-Art/sheezy-hub/issues/new?assignees=&labels=documentation&projects=&template=documentation-update.md&title=%5BDOCS%5D+Documentation+Update...).
 
 # Index
+- [Image Dimensions](#image-dimensions)
 - [Content Editing](#content-editing)
   - [Markdown](#markdown)
   - [Tone Indicators](#tone-indicators)
@@ -17,6 +18,21 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
   - [Embed](#embed)
 - [Search](#search)
   - [Shuffle](#shuffle)
+
+# Image Dimensions
+
+| Resource Type | Maximum Width (pixels) | Maximum Height (pixels) |
+|-|-|-|
+| **Artwork Image** | `4,000` | `4,000` |
+| **Artwork Thumbnail** | `400` | `400` |
+| **Pinboard Block Background** | `3,840` | `2,160` |
+| **Pinboard Pin** | `400` | `400` |
+| **Profile Background** | `3,840` | `2,160` |
+| **Profile Cover** | `10,000` | `400` |
+| **Profile Cursor** | `64` | `64` |
+| **Profile Doll** | `640` | `640` |
+| **Profile Photo** | `400` | `400` |
+| **Username Decoration** | `64` | `64` |
 
 # Content Editing
 
