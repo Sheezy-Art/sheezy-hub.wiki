@@ -130,6 +130,7 @@ Currently supported services are as follows:
 * [Instagram](https://instagram.com)
 * [Issuu](https://issuu.com)
 * [Kickstarter](https://www.kickstarter.com)
+* [Ko-Fi](https://ko-fi.com/)
 * [Meetup](https://www.meetup.com)
 * [Mixcloud](https://www.mixcloud.com)
 * [Reddit](https://www.reddit.com)
