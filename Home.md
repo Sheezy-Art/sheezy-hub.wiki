@@ -104,7 +104,15 @@ Below is a list of all available profile block types.
 
 ### Custom Content
 
-Custom Content Blocks allow you to create your own mini-site inside a block on your profile. They utilise a basic, sanitised version of HTML. JavaScript, form inputs and CSS Stylesheets are automatically removed upon save - though elements with the `style` attribute are still fully supported. You can also utilise [Tailwind CSS](https://tailwindcss.com) for styling if you like.
+Custom Content Blocks allow you to create your own mini-site inside a block on your profile. They utilise a basic, sanitised version of HTML.
+
+JavaScript, form inputs and CSS Stylesheets are automatically **removed** upon save - though elements with the `style` attribute are still fully supported. You can also utilise [Tailwind CSS](https://tailwindcss.com) for styling if you like.
+
+Note that Custom Content and Profile Information blocks that are set to HTML mode will have **no pre-included text formatting**. If you'd like to automatically format a section of text in your code, you can wrap it with the following:
+
+```<div class="prose">``` ... ```</div>```
+
+The `prose` class will automatically format heading tags (`<h1>`, `<h2>`, etc.) as well as `<blockquote>`s, `<code>` blocks and `<ul>` lists. It will also add padding around `<p>` paragraph and `<img>` image tags.
 
 ### Embed
 
