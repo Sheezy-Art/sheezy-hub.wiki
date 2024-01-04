@@ -9,6 +9,7 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
 - [Content Editing](#content-editing)
   - [Markdown](#markdown)
   - [Tone Indicators](#tone-indicators)
+- [Persona Accounts](#persona-accounts)
 - [Friends & Followers](#friends--followers)
   - [The Relationship Flow](#the-relationship-flow)
   - [Request Contact](#request-contact)
@@ -55,6 +56,16 @@ Sheezy supplies a few of its own Markdown tags to help you embed information in 
 Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carrd.co/#masterlist) when posting comments. Tone Indicators are a novel way of expressing some of the deeper meaning behind the words you type.
 
 [<img width="414" alt="Tone Indicators Masterlist" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
+
+# Persona Accounts
+
+A **Persona** is the name given to Sherry's **sub-accounts** system. Head to your **Account Settings** page and find the **Personas** tab - from there, you can create a set number of sub-accounts based on your current [Subscriber Tier](https://sheezy.dev/subscribe).
+
+Every persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments and interact with other users and personas while a persona is active. This is especially useful for DID Systems, OC Roleplaying, and advanced artwork categorisation.
+
+If you wanted to, you could even create a Persona account and use it as your own "mini community" - you could set up some Comments Blocks on the persona's profile, for example, to create a rudimentary forum. The possibilities are endless!
+
+*Note that other users and personas will see a small glyph next to your Persona's username that confirms that it is a persona. Personas are subject to the same moderation rules as regular users, and our Moderation team reserve the right to remove Personas that routinely break our rules or use the feature as a means of badgering or harassing other users.*
 
 # Friends & Followers
 
