@@ -48,14 +48,19 @@ Sheezy supplies a few of its own Markdown tags to help you embed information in 
 | Format | Example | Effect |
 |-|-|-|
 | `#{tag}` | `#cat` | Will link to the search page for this particular tag |
-| `@{username}` | `@dorfde` | Will show the specified user's avatar inline |
-| `@{username}${persona}` | `@thiccmurg$seth` | Will show the specified persona's avatar inline |
+| `@{username}` | `@dorfde` | Will link to specified user's profile |
+| `@{username}${persona}` | `@thiccmurg$seth` | Will link to specified persona's profile |
+| `[@{username}]` | `[@dorfde]` | Will show the specified user's avatar inline |
+| `[@{username}${persona}]` | `[@thiccmurg$seth]` | Will show the specified persona's avatar inline |
+| `[https://sheezy.art/{username}/gallery/{artwork}]` | `[https://sheezy.dev/heliumcircus/gallery/yor]` | Will display the linked artwork's thumbnail inline |
 
 ### Tone Indicators
 
 Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carrd.co/#masterlist) when posting comments. Tone Indicators are a novel way of expressing some of the deeper meaning behind the words you type.
 
-[<img width="414" alt="Tone Indicators Masterlist" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
+Tone Indicators are completely optional and the dropdown menu to access them can be toggled on or off in your account settings dashboard under 'Preferences'.
+
+[<img width="360" alt="Tone Indicators Masterlist" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
 
 # Persona Accounts
 
@@ -132,6 +137,7 @@ The **Embed Block** allows you to embed content from other websites into a block
 Currently supported services are as follows:
 * [Amazon](https://amazon.com)
 * [Animoto](https://animoto.com)
+* [Bandcamp](https://bandcamp.com)
 * [Cloudup](https://cloudup.com)
 * [Crowdsignal](https://crowdsignal.com)
 * [Dailymotion](https://www.dailymotion.com)
