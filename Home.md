@@ -170,7 +170,7 @@ Currently supported services are as follows:
 * [X (Twitter)](https://x.com/)
 * [YouTube](https://youtube.com/)
 
-Note that if you cannot find a service in this list - check whether they offer 'Embed Code'. Bandcamp, for example, offers HTML embed code that you can paste into a [Custom Content](#custom-content) block instead.
+Note that if you cannot find a service in this list - check whether they offer 'Embed Code'. Some services offer HTML embed code that you can paste into a [Custom Content](#custom-content) block instead.
 
 If you'd like to request support for a service, please feel free to open a [Feature Request](https://github.com/Sheezy-Art/sheezy-hub/discussions/categories/feature-requests).
 
