@@ -122,7 +122,7 @@ Below is a list of all available profile block types.
 
 Custom Content Blocks allow you to create your own mini-site inside a block on your profile. They utilise a basic, sanitised version of HTML.
 
-JavaScript and form inputs are automatically **removed** upon save - though `<style>` tags and elements with the `style` attribute are still fully supported.
+JavaScript and event handler attributes are automatically **removed** upon save - though `<style>` tags and elements with the `style` attribute are still fully supported.
 
 Note that Custom Content and Profile Information blocks that are set to HTML mode will have **no pre-included text formatting**. If you'd like to automatically format a section of text in your code, you can wrap it with the following:
 
