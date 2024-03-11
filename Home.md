@@ -30,7 +30,7 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
 | **Pinboard Block Background** | `3,840` | `2,160` |
 | **Pinboard Pin** | `400` | `400` |
 | **Profile Background** | `3,840` | `2,160` |
-| **Profile Cover** | `10,000` | `400` |
+| **Profile Cover** | `4,000` | `200` |
 | **Profile Cursor** | `64` | `64` |
 | **Profile Doll** | `640` | `640` |
 | **Profile Photo** | `400` | `400` |
