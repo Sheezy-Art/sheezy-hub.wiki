@@ -1,4 +1,5 @@
-# Sheezy Lore
+# Original Characters
+Officially Sheezy.Art characters.
 
 ## Sheemz – The Sheezy.Art Mascot
 Character by [@sebbotto](https://sheezy.art/sebbotto)
