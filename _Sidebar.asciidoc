@@ -1,13 +1,12 @@
 == Links
 ====
 . link:https://ko-fi.com/sheezy[Ko-Fi]
-. link:https://patreon.com/sheezy?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_creator&utm_content=join_link[Patreon]
+. link:https://patreon.com/sheezy[Patreon]
 . link:https://www.paypal.com/donate/?hosted_button_id=D3HV3TT3CTLQY[PayPal]
 ====
 == Documentation
 ====
-. link:https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Frequently%20Asked%20Questions.md[FAQs]
-. link:https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Mission%20Statement.md[Mission Statement]
-. link:https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Rules%20%26%20Ratings.md[Rules & Ratings]
-. link:https://github.com/Sheezy-Art/sheezy-hub/blob/main/Documentation/Terms%20%26%20Conditions.md[Terms & Conditions]
+. link:https://sheezy.art/faqs[FAQs]
+. link:https://sheezy.art/rules[Rules & Ratings]
+. link:https://sheezy.art/terms[Terms & Conditions]
 ====
