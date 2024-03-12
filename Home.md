@@ -68,7 +68,7 @@ Sheezy supplies a few of its own Markdown tags to help you embed information in 
 | `@{username}${persona}` | `@thiccmurg$seth` | Will link to specified persona's profile |
 | `[@{username}]` | `[@dorfde]` | Will show the specified user's avatar inline |
 | `[@{username}${persona}]` | `[@thiccmurg$seth]` | Will show the specified persona's avatar inline |
-| `[https://sheezy.art/{username}/gallery/{artwork}]` | `[https://sheezy.dev/heliumcircus/gallery/yor]` | Will display the linked artwork's thumbnail inline |
+| `[https://sheezy.art/{username}/gallery/{artwork}]` | `[https://sheezy.art/heliumcircus/gallery/yor]` | Will display the linked artwork's thumbnail inline |
 
 ### Tone Indicators
 
