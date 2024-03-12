@@ -1,5 +1,5 @@
 # Original Characters
-Officially Sheezy.Art characters.
+Our creative community has come up with a number of unique characters you won't find anywhere else!
 
 ## Sheemz – The Sheezy.Art Mascot
 Character by [@sebbotto](https://sheezy.art/sebbotto)
