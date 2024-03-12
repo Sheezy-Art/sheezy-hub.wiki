@@ -12,6 +12,10 @@ A bastardization of the site's name.
 
 ![](https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/fd2136ee-e4a5-4fee-94db-805ca41c4895)
 
+---
+
+[More Sheemz Artwork](https://sheezy.art/browse?q=%23sheemz)
+
 ## Mern The (Tech Stack) Wizard
 Character by [@legolegoparty129](https://sheezy.art/legolegoparty129)
 
@@ -28,3 +32,7 @@ Sheezy runs on a MERN stack; [MongoDB](https://www.mongodb.com/), [Express](http
 
 [Mern The Wizard and Jake The Dog](https://sheezy.art/legolegoparty129/gallery/jake-meets-mern-the-ultimate-crossover) (by [@legolegoparty129](https://sheezy.art/legolegoparty129))
 ![](https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/5fdd17fc-be2a-40c0-bcd2-f4562329dc1c)
+
+---
+
+[More Mern Artwork](https://sheezy.art/browse?q=%23mern)
