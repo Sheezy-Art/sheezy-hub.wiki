@@ -7,7 +7,7 @@ Character by [@sebbotto](https://sheezy.art/sebbotto)
 
 A bastardization of the site's name.
 
-## Artwork
+## Reference
 [Sheemz Character Reference](https://sheezy.art/sebbotto/gallery/sheemz-mascot-design) (by [@sebbotto](https://sheezy.art/sebbotto))
 
 ![](https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/fd2136ee-e4a5-4fee-94db-805ca41c4895)
@@ -23,7 +23,7 @@ Character by [@legolegoparty129](https://sheezy.art/legolegoparty129)
 
 Sheezy runs on a MERN stack; [MongoDB](https://www.mongodb.com/), [Express](https://expressjs.com/), [Remix](https://remix.run/) and [Node.js](https://nodejs.org/en), and it's a lot of technogical wizardry.
 
-## Artwork
+## Reference
 
 [How to Draw Mern](https://sheezy.art/legolegoparty129/gallery/how-to-draw-mern) (by [@legolegoparty129](https://sheezy.art/legolegoparty129))
 ![](https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/dba06b36-161e-4404-abc6-7fbacdb925ce)
