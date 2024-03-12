@@ -16,7 +16,7 @@ A bastardization of the site's name.
 
 [More Sheemz Artwork](https://sheezy.art/browse?q=%23sheemz)
 
-# Mern The (Tech Stack) Wizard
+# Mern The Wizard
 Character by [@legolegoparty129](https://sheezy.art/legolegoparty129)
 
 ## Etymology
