@@ -80,7 +80,7 @@ Tone Indicators are completely optional and the dropdown menu to access them can
 
 # Persona Accounts
 
-A **Persona** is the name given to Sherry's **sub-accounts** system. Head to your **Account Settings** page and find the **Personas** tab - from there, you can create a set number of sub-accounts based on your current [Subscriber Tier](https://sheezy.dev/subscribe). The free tier allows 5 personas.
+A **Persona** is the name given to Sheezy's **sub-accounts** system. Head to your **Account Settings** page and find the **Personas** tab - from there, you can create a set number of sub-accounts based on your current [Subscriber Tier](https://sheezy.dev/subscribe). The free tier allows 5 personas.
 
 Every persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments and interact with other users and personas while a persona is active. This is especially useful for DID Systems, OC Roleplaying, and advanced artwork categorisation.
 
