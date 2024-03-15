@@ -6,5 +6,37 @@ The **Embed Block** allows you to embed content from other websites into a block
 
 Currently supported services are as follows:
 
-* [YouTube](https://youtube.com/)
-* a few more
+* Amazon
+* Animoto
+* Bandcamp
+* Cloudup
+* Crowdsignal
+* DailyMotion
+* DeviantArt
+* Flickr
+* Imgur
+* Instagram
+* Issuu
+* Kickstarter
+* Kofi
+* Meetup
+* Mixcloud
+* Reddit
+* ReverbNation
+* Screencast
+* Scribd
+* Slideshare
+* Smugmug
+* SomeeCards
+* Soundcloud
+* SpeakerDeck
+* Spotify
+* Ted
+* Tiktok
+* Tumblr
+* Twitch
+* VideoPress
+* Vimeo
+* Wordpress
+* X/Twitter
+* YouTube
