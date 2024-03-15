@@ -1,9 +1,17 @@
+== Pages
+====
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki[Home]
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block[Embed Block]
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Original-Characters[Original Characters]
+====
+
 == Links
 ====
 . link:https://ko-fi.com/sheezy[Ko-Fi]
 . link:https://patreon.com/sheezy[Patreon]
 . link:https://www.paypal.com/donate/?hosted_button_id=D3HV3TT3CTLQY[PayPal]
 ====
+
 == Documentation
 ====
 . link:https://sheezy.art/faqs[FAQs]
