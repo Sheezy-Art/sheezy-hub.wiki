@@ -4,7 +4,7 @@ _This wiki is a Work In Progress and does not represent final functionality._
 
 The **Embed Block** allows you to embed content from other websites into a block on your profile.
 
-Alternatively, some services offer HTML embed code that you can paste into a [Custom Content](https://github.com/Sheezy-Art/sheezy-hub/wiki#custom-content) block instead. This is great for sites we don't support, or in cases where you want to add an embed to existing HTML content.
+Alternatively, some services offer HTML embed code that you can paste into a [Custom Content](https://github.com/Sheezy-Art/sheezy-hub/wiki#custom-content) block instead. Embed code is great for sites we don't support, or in cases where you want to add an embed to an existing Content Block.
 
 <!-- If you'd like to request support for a service, please feel free to open a [Feature Request](https://github.com/Sheezy-Art/sheezy-hub/discussions/categories/feature-requests). -->
 
