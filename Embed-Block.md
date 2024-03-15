@@ -6,6 +6,19 @@ The **Embed Block** allows you to embed content from other websites into a block
 
 Currently supported services are as follows:
 
+## Most popular
+* X/Twitter
+* YouTube
+* Ko-Fi
+* Instagram
+* Spotify
+* Tumblr
+* Imgur
+* SoundCloud
+* Bandcamp
+* Twitch
+
+## All services
 * Amazon
 * Animoto
 * Bandcamp
@@ -28,11 +41,11 @@ Currently supported services are as follows:
 * Slideshare
 * Smugmug
 * SomeeCards
-* Soundcloud
+* SoundCloud
 * SpeakerDeck
 * Spotify
 * Ted
-* Tiktok
+* TikTok
 * Tumblr
 * Twitch
 * VideoPress
