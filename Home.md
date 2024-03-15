@@ -148,47 +148,7 @@ The `prose` class will automatically format heading tags (`<h1>`, `<h2>`, etc.) 
 
 ### Embed
 
-The **Embed Block** allows you to embed content from other websites into a block on your profile. Typically embed blocks will support services that offer [oEmbed](https://oembed.com) functionality, though there are a few notable exceptions.
-
-Currently supported services are as follows:
-* [Amazon](https://amazon.com)
-* [Animoto](https://animoto.com)
-* [Bandcamp](https://bandcamp.com)
-* [Cloudup](https://cloudup.com)
-* [Crowdsignal](https://crowdsignal.com)
-* [Dailymotion](https://www.dailymotion.com)
-* [DeviantArt](https://www.deviantart.com)
-* [Flickr](https://www.flickr.com)
-* [Imgur](https://imgur.com)
-* [Instagram](https://instagram.com)
-* [Issuu](https://issuu.com)
-* [Kickstarter](https://www.kickstarter.com)
-* [Ko-Fi](https://ko-fi.com/)
-* [Meetup](https://www.meetup.com)
-* [Mixcloud](https://www.mixcloud.com)
-* [Reddit](https://www.reddit.com)
-* [Reverbnation](https://www.reverbnation.com)
-* [Screencast](https://www.screencast.com)
-* [Scribd](https://www.scribd.com)
-* [Slideshare](https://www.slideshare.net)
-* [Smugmug](https://www.smugmug.com)
-* [Someecards](https://www.someecards.com)
-* [SoundCloud](https://soundcloud.com)
-* [SpeakerDeck](https://speakerdeck.com)
-* [Spotify](https://www.spotify.com)
-* [Ted](https://www.ted.com)
-* [TikTok](https://tiktok.com)
-* [Tumblr](https://tumblr.com/)
-* [Twitch](https://twitch.tv/)
-* [VideoPress](https://videopress.com)
-* [Vimeo](https://vimeo.com)
-* [WordPress](https://wordpress.com/)
-* [X (Twitter)](https://x.com/)
-* [YouTube](https://youtube.com/)
-
-Note that if you cannot find a service in this list - check whether they offer 'Embed Code'. Some services offer HTML embed code that you can paste into a [Custom Content](#custom-content) block instead.
-
-If you'd like to request support for a service, please feel free to open a [Feature Request](https://github.com/Sheezy-Art/sheezy-hub/discussions/categories/feature-requests).
+This section has moved to [Embed Block](https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block).
 
 # Search
 
