@@ -31,18 +31,18 @@ Currently supported services are as follows:
 * Instagram
 * Issuu
 * Kickstarter
-* Kofi
+* Ko-Fi
 * Meetup
 * Mixcloud
 * Reddit
 * ReverbNation
 * Screencast
 * Scribd
-* Slideshare
+* SlideShare
 * Smugmug
-* SomeeCards
+* Someecards
 * SoundCloud
-* SpeakerDeck
+* Speaker Deck
 * Spotify
 * Ted
 * TikTok
@@ -50,6 +50,6 @@ Currently supported services are as follows:
 * Twitch
 * VideoPress
 * Vimeo
-* Wordpress
+* WordPress
 * X/Twitter
 * YouTube
