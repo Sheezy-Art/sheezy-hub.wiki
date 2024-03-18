@@ -13,7 +13,6 @@ This wiki aims to be a comprehensive guide on how to use the Sheezy.Art website,
 - [Persona Accounts](#persona-accounts)
 - [Friends & Followers](#friends--followers)
   - [The Relationship Flow](#the-relationship-flow)
-  - [Request Contact](#request-contact)
   - [A Note on Personas](#a-note-on-personas)
 - [Profile Blocks](#profile-blocks)
   - [Custom Content](#custom-content)
