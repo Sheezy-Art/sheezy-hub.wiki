@@ -223,7 +223,7 @@ Icons stack on top of each other. If you subscribe to the site, your icon will b
 
 It's important to note that subscribing does not overwrite the previous icons - it simply layers on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was just simply just hidden by your subscriber icon stacking on top.
 
-| Icon | Description
+| Icon | Description |
 |-|-|
 <!-- | Banned | Rarely used so commenting this out. Account banned for violating our ToC or Rules. | -->
 | Persona | The only icon Persona sub-accounts are able to have. |
