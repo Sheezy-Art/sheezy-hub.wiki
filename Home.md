@@ -223,20 +223,19 @@ Icons stack on top of each other. If you subscribe to the site, your icon will b
 
 It's important to note that subscribing does not overwrite the previous icons - it simply layers on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was just simply just hidden by your subscriber icon stacking on top.
 
+Below is a list of all available icons, listed in order of priority. For example, your **Cake Day** icon always overrides your subscriber icon.
+
 | Icon | Description |
 |-|-|
-<!-- | Banned | Rarely used so commenting this out. Account banned for violating our ToC or Rules. | -->
 | Persona | The only icon Persona sub-accounts are able to have. |
 | Cake Day | Shows up on the anniversary of the day you joined Sheezy. |
-| Admin | Administrative Team member |
-| Developer | Development Team member |
-| Moderator | Moderator Team member |
-| Technical Helper | Technical Team member |
-| Helper | Helper team member |
+| Admin | [Administrative Team](https://sheezy.art/staff#administrative-team) member |
+| Moderator | [Moderation Team](https://sheezy.art/staff#moderation-team) member |
+| Developer | [Development Team](https://sheezy.art/staff#development-team) member |
+| Technical Helper | [Technical Team](https://sheezy.art/staff#technical-team) member |
+| Helper | [Helper team](https://sheezy.art/staff#helpers) member |
 | Investor | Subscriber tier |
 | VIP | Subscriber tier |
 | Pro | Subscriber tier |
 | Basic | Subscriber tier | 
-<!-- | Nitro Booster | Not implemented. Will be assigned to people who boost our Discord and link their account. | -->
 | Beta Tester | The minimal icon every user has. |
-<!-- | Free Member | Not implemented. Will be used once we stop assigning Beta Tester to users. | -->
