@@ -59,6 +59,9 @@ Throughout the site, you will likely encounter the Markdown Editor at some point
 
 Markdown is a text editing standard that utilises certain special characters to emphasise text in different ways. You can read more about the Markdown editing standard [Here](https://commonmark.org/help/).
 
+In the future, Sheezy will supply a few of its own Markdown tags to allow for the ability of mentioning users, and embedding artwork thumbnails into posts.
+
+<!--
 Sheezy supplies a few of its own Markdown tags to help you embed information in a description, comment or post.
 
 | Format | Example | Effect |
@@ -69,6 +72,7 @@ Sheezy supplies a few of its own Markdown tags to help you embed information in 
 | `[@{username}]` | `[@dorfde]` | Will show the specified user's avatar inline |
 | `[@{username}${persona}]` | `[@thiccmurg$seth]` | Will show the specified persona's avatar inline |
 | `[https://sheezy.art/{username}/gallery/{artwork}]` | `[https://sheezy.art/heliumcircus/gallery/yor]` | Will display the linked artwork's thumbnail inline |
+-->
 
 ### Tone Indicators
 
