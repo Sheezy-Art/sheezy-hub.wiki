@@ -223,7 +223,7 @@ Icons stack on top of each other. If you subscribe to the site, your icon will b
 
 It's important to note that subscribing does not overwrite the previous icons - it simply layers on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was just simply just hidden by your subscriber icon stacking on top.
 
-Below is a list of all available icons, listed in order of priority. For example, your **Cake Day** icon always overrides your subscriber icon.
+Below is a list of all available icons, listed in order of priority.
 
 | Icon | Description |
 |-|-|
