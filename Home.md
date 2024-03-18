@@ -85,11 +85,11 @@ Tone Indicators are completely optional and the dropdown menu to access them can
 
 A **Persona** is the name given to Sheezy's **sub-accounts** system. Head to your **Account Settings** page and find the **Personas** tab - from there, you can create a set number of sub-accounts based on your current [Subscriber Tier](https://sheezy.dev/subscribe). The free tier allows 5 personas.
 
-Every persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments and interact with other users and personas while a persona is active. This is especially useful for DID Systems, OC Roleplaying, and advanced artwork categorisation.
+Every persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments and interact with other users and personas while a persona is active. This is especially useful for [DID](https://en.wiktionary.org/wiki/dissociative_identity_disorder) systems, [OC](https://en.wiktionary.org/wiki/original_character) roleplaying, and advanced artwork categorisation.
 
 If you wanted to, you could even create a Persona account and use it as your own "mini community" - you could set up some Comments Blocks on the persona's profile, for example, to create a rudimentary forum. The possibilities are endless!
 
-*Note that other users and personas will see a small glyph next to your Persona's username that confirms that it is a persona. Personas are subject to the same moderation rules as regular users, and our Moderation team reserve the right to remove Personas that routinely break our rules or use the feature as a means of badgering or harassing other users.*
+*Note that other users and personas will see a small glyph next to your Persona's username that confirms that it is a persona. Personas are subject to the same moderation rules as regular users, and our Moderation Team reserve the right to remove Personas that routinely break our rules or use the feature as a means of badgering or harassing other users.*
 
 # Friends & Followers
 
