@@ -217,6 +217,8 @@ Want to see some cool One Piece artwork? Type `#onepiece` into the search bar an
 
 ## Username Icons
 
+<!-- Staff Ref: https://canary.discord.com/channels/1172529353834364979/1193684137358393424/1219308114722164798 -->
+
 We have a few icons that show up before your username. These typically indicate your level of support for the site.
 
 Icons stack on top of each other. If you subscribe to the site, your icon will be changed to one of the subscriber tiers instead of **Beta Tester**. If your subscription ever expires, you'll be reverted back to your previous **Beta Tester** icon.
