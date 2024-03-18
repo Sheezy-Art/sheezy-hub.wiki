@@ -95,7 +95,7 @@ If you wanted to, you could even create a Persona account and use it as your own
 
 Sheezy has five different types of member relationships &mdash; **Follower**, **Mutuals**, **Friends**, **Contacts**, and of course **Blocked**.
 
-These should all be fairly self explanatory, but they are not completely separate stages. These relationships 'stack' to build an overarching connection between yourself and another user &mdash; for example, you cannot friend someone unless you both follow each other.
+These should all be fairly self explanatory, but they are not completely separate stages. These relationships 'stack' to build an overarching connection between yourself and another user &mdash; for example, you cannot friend someone unless you both follow each other first.
 
 ## The Relationship Flow
 
