@@ -139,7 +139,7 @@ Personas can have their own unique set of friends and followers. These can be be
 
 Profile Blocks allow you to customise your profile by organising it into a grid of small containers that display various elements such as artwork thumbnails, user profile photos, awards, and even custom HTML.
 
-Below is a list of all available profile block types.
+Here's a list of a few available profile block types:
 
 ### Custom Content
 
