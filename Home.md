@@ -19,6 +19,7 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
   - [Embed](#embed)
 - [Search](#search)
   - [Shuffle](#shuffle)
+- [Username Icons](#username-icons)
 
 # Image Dimensions
 
@@ -213,3 +214,13 @@ One really fun way of finding new artwork is by using Sheezy's **Shuffle Button*
 Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and Personas, and will even match whatever you type into the search bar!
 
 Want to see some cool One Piece artwork? Type `#onepiece` into the search bar and hit Shuffle. It's that easy!
+
+## Username Icons
+
+We have a few icons that show up before your username. These typically indicate your level of support for the site.
+
+Icons stack on top of each other. If you subscribe to the site, your icon will be changed to one of the subscriber tiers instead of **Beta Tester**. If your subscription ever expires, you'll be reverted back to your previous **Beta Tester** icon.
+
+It's important to note that subscribing does not overwrite the previous icons - it simply layers on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was just simply just hidden by your subscriber icon stacking on top.
+
+
