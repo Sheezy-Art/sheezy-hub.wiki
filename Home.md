@@ -227,7 +227,7 @@ Below is a list of all available icons, listed in order of priority:
 
 | Icon | Description |
 |-|-|
-| Persona | The only icon Persona sub-accounts are able to have. |
+| Persona | The only icon [Persona Accounts](#persona-accounts) are able to have. |
 | Cake Day | Shows up on the anniversary of the day you joined Sheezy. |
 | Admin | [Administrative Team](https://sheezy.art/staff#administrative-team) member |
 | Moderator | [Moderation Team](https://sheezy.art/staff#moderation-team) member |
