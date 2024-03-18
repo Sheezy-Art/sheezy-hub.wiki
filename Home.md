@@ -194,10 +194,11 @@ Available artwork types are as follows:
 | Search Tag | Artwork Type |
 |-|-|
 | `<audio>` | Audio and music artworks |
-| `<game>` | HTML5 game artworks |
+| `<game>` | HTML5 game artworks (not currently supported) |
 | `<gif>` | Animated GIF artworks |
 | `<image>` | Flat image artworks |
 | `<literature>` | Written word artworks |
+| `<model>` | 3D model artworks (not currently supported) |
 | `<swf>` | Adobe SWF artworks |
 | `<video>` | Animations, films and video artworks |
 
