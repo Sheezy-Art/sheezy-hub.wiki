@@ -239,3 +239,7 @@ Below is a list of all available icons, listed in order of priority. For example
 | Pro | Subscriber tier |
 | Basic | Subscriber tier | 
 | Beta Tester | The minimal icon every user has. |
+
+<!-- Banned | Rarely used so commenting this out. Account banned for violating our ToC or Rules. -->
+<!-- Nitro Booster | Not implemented. Will be assigned to people who boost our Discord and link their account. -->
+<!-- Free Member | Not implemented. Will be used once we stop assigning Beta Tester to users. -->
