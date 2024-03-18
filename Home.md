@@ -75,9 +75,9 @@ Sheezy supplies a few of its own Markdown tags to help you embed information in 
 
 ### Tone Indicators
 
-Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carrd.co/#masterlist) when posting comments. Tone Indicators are a novel way of expressing some of the deeper meaning behind the words you type.
+Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carrd.co/#masterlist) when posting comments. **Tone Indicators** are a novel way of expressing some of the deeper meaning behind the words you type.
 
-Tone Indicators are completely optional and the dropdown menu to access them can be toggled on or off in your account settings dashboard under 'Preferences'.
+**Tone Indicators** are completely optional and the dropdown menu to access them can be toggled on or off in your account settings dashboard under 'Preferences'.
 
 [Tone Indicators Masterlist](https://toneindicators.carrd.co/#masterlist)
 
