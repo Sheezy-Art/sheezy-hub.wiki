@@ -79,7 +79,7 @@ Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carr
 
 Tone Indicators are completely optional and the dropdown menu to access them can be toggled on or off in your account settings dashboard under 'Preferences'.
 
-[Click here to visit the Tone Indicators Masterlist.](https://toneindicators.carrd.co/#masterlist)
+[Tone Indicators Masterlist](https://toneindicators.carrd.co/#masterlist)
 
 [<img width="360" alt="Tone Indicators Masterlist" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
 
