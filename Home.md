@@ -235,7 +235,7 @@ Below is a list of all available icons, listed in order of priority:
 | Moderator | [Moderation Team](https://sheezy.art/staff#moderation-team) member |
 | Developer | [Development Team](https://sheezy.art/staff#development-team) member |
 | Technical Helper | [Technical Team](https://sheezy.art/staff#technical-team) member |
-| Helper | [Helper team](https://sheezy.art/staff#helpers) member |
+| Helper | [Helper Team](https://sheezy.art/staff#helpers) member |
 | Investor | Subscriber tier |
 | VIP | Subscriber tier |
 | Pro | Subscriber tier |
