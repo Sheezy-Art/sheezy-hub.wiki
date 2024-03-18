@@ -67,9 +67,9 @@ Sheezy supplies a few of its own Markdown tags to help you embed information in 
 |-|-|-|
 | `#{tag}` | `#cat` | Will link to the search page for this particular tag |
 | `@{username}` | `@dorfde` | Will link to specified user's profile |
-| `@{username}${persona}` | `@thiccmurg$seth` | Will link to specified persona's profile |
+| `@{username}${persona}` | `@thiccmurg$seth` | Will link to specified Persona's profile |
 | `[@{username}]` | `[@dorfde]` | Will show the specified user's avatar inline |
-| `[@{username}${persona}]` | `[@thiccmurg$seth]` | Will show the specified persona's avatar inline |
+| `[@{username}${persona}]` | `[@thiccmurg$seth]` | Will show the specified Persona's avatar inline |
 | `[https://sheezy.art/{username}/gallery/{artwork}]` | `[https://sheezy.art/heliumcircus/gallery/yor]` | Will display the linked artwork's thumbnail inline |
 -->
 
@@ -83,13 +83,13 @@ Tone Indicators are completely optional and the dropdown menu to access them can
 
 # Persona Accounts
 
-A **Persona** is the name given to Sheezy's **sub-accounts** system. Head to your **Account Settings** page and find the **Personas** tab - from there, you can create a set number of sub-accounts based on your current [Subscriber Tier](https://sheezy.dev/subscribe). The free tier allows 5 personas.
+A **Persona** is the name given to Sheezy's **sub-accounts** system. Head to your **Account Settings** page and find the **Personas** tab - from there, you can create a set number of sub-accounts based on your current [Subscriber Tier](https://sheezy.dev/subscribe). The free tier allows 5 Personas.
 
-Every persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments and interact with other users and personas while a persona is active. This is especially useful for [DID](https://en.wiktionary.org/wiki/dissociative_identity_disorder) systems, [OC](https://en.wiktionary.org/wiki/original_character) roleplaying, and advanced artwork categorisation.
+Every Persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments and interact with other users and Personas while a Persona is active. This is especially useful for [DID](https://en.wiktionary.org/wiki/dissociative_identity_disorder) systems, [OC](https://en.wiktionary.org/wiki/original_character) roleplaying, and advanced artwork categorisation.
 
-If you wanted to, you could even create a Persona account and use it as your own "mini community" - you could set up some Comments Blocks on the persona's profile, for example, to create a rudimentary forum. The possibilities are endless!
+If you wanted to, you could even create a Persona account and use it as your own "mini community" - you could set up some Comments Blocks on the Persona's profile, for example, to create a rudimentary forum. The possibilities are endless!
 
-*Note that other users and personas will see a small icon next to your Persona's username that confirms that it is a persona. Personas are subject to the same moderation rules as regular users, and our Moderation Team reserve the right to remove Personas that routinely break our rules or use the feature as a means of badgering or harassing other users.*
+*Note that other users and Personas will see a small icon next to your Persona's username that confirms that it is in fact a Persona account. Personas are subject to the same moderation rules as regular users, and our Moderation Team reserve the right to remove Personas that routinely break our rules or use the feature as a means of badgering or harassing other users.*
 
 # Friends & Followers
 
@@ -131,7 +131,7 @@ When you send a contact request, your friend will receive a notification with an
 
 #### A Note on Personas
 
-Personas can have their own unique set of friends and followers. These can be between members and other personas. Note, however, that blocking and contact requests are user-level actions - that is, blocking a user will also block all of their personas, and personas cannot be sent contact requests.
+Personas can have their own unique set of friends and followers. These can be between members and other Personas. Note, however, that blocking and contact requests are user-level actions - that is, blocking a user will also block all of their Personas, and Personas cannot be sent contact requests.
 
 # Profile Blocks
 
@@ -169,7 +169,7 @@ Sheezy's search engine utilises some common text patterns to make searching for 
 | `>{sort key}` or `<{sort key}` | `>trending` | Will sort items by the given key. `>` is a descending search, `<` is an ascending search |
 | `<{type}>` | `<video>` | Will show items that match the specified artwork type |
 | `@{username}` | `@dorfde` | Will show items from this user. Can be used multiple times per search |
-| `@{username}${persona}` | `@thiccmurg$seth` | Will show items from this persona. Can be used multiple times per search |
+| `@{username}${persona}` | `@thiccmurg$seth` | Will show items from this Persona. Can be used multiple times per search |
 
 All of these formats can be negated by adding a `-` at the start of your search term. You can chain search terms together to create limitless and highly specific filters.
 
@@ -208,6 +208,6 @@ One really fun way of finding new artwork is by using Sheezy's **Shuffle Button*
 
 <img width="200" alt="Screenshot 2023-11-18 at 21 37 51" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/3a62b1d9-961a-45d5-9991-c46a64f41bbc">
 
-Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and personas, and will even match whatever you type into the search bar!
+Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and Personas, and will even match whatever you type into the search bar!
 
 Want to see some cool One Piece artwork? Type `#onepiece` into the search bar and hit Shuffle. It's that easy!
