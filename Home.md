@@ -112,7 +112,7 @@ Blocking a user negates and resets all other forms of user relationship. If you 
 
 When you follow a user, or a user follows you, the sender becomes a 'Follower'. This is the most basic kind of relationship and is one-way.
 
-If you'd prefer that a particular account does not follow you, you can 'Dismiss' a follower. They will still see you in their following list, but will not see your work appear in their activity feed or on their homepage. This can be undone from your 'Friends' page.
+If you'd prefer that a particular account does not follow you, you can use the 'Remove Follower' button, which behaves the same as [soft-blocking](https://en.wiktionary.org/wiki/soft-block) on other platforms.
 
 ### Mutuals
 
