@@ -86,15 +86,21 @@ Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carr
 
 # Persona Accounts
 
-A **Persona** is the name given to Sheezy's **sub-accounts** system. Personas can be created to and logged in using the [Personas] tab on your account settings. You're allowed to create a set number of Personas based on your current [Subscriber Tier](https://sheezy.art/subscribe). The free tier allows 5 Personas.
+A **Persona** is the name given to Sheezy's **sub-accounts** system. Personas can be created using [Personas](https://sheezy.art/nyoom/account/personas) tab in your account settings. You're allowed to create a set number of Personas based on your current [Subscriber Tier](https://sheezy.art/subscribe). The free tier allows 5 Personas.
 
-You can quickly switch to any of your personas using your 
-
-Every Persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments and interact with other users and Personas while a Persona is active. This is especially useful for [DID](https://en.wiktionary.org/wiki/dissociative_identity_disorder) systems, [OC](https://en.wiktionary.org/wiki/original_character) roleplaying, and advanced artwork categorisation.
+Every Persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments, and interact with other users and Personas while a Persona is active. This is especially useful for [DID](https://en.wiktionary.org/wiki/dissociative_identity_disorder) systems, [OC](https://en.wiktionary.org/wiki/original_character) roleplaying, and advanced artwork categorisation.
 
 If you wanted to, you could even create a Persona account and use it as your own "mini community" - you could set up some Comments Blocks on the Persona's profile, for example, to create a rudimentary forum. The possibilities are endless!
 
-*Note that other users and Personas will see a small icon next to your Persona's username that confirms that it is in fact a Persona account. Personas are subject to the same moderation rules as regular users, and our Moderation Team reserve the right to remove Personas that routinely break our rules or use the feature as a means of badgering or harassing other users.*
+You can quickly switch to any of your personas using your user dropdown menu.
+
+<!-- nobody will truly the appreciate the amount of inspect element put into this screenshot -->
+<img width="400" alt="" src="https://github.com/Sheezy-Art/sheezy-hub/assets/162844400/abaa50cc-65fd-480c-80fe-84585188f193">
+
+## Disclaimers
+1. Other users and Personas will see an icon next to your Persona's username which confirms that it is a Persona. 
+2. Personas are subject to the same moderation rules as regular users, and our [Moderation Team](https://sheezy.art/staff#moderation-team) reserve the right to remove Personas that routinely break our rules or use the feature as a means of badgering or harassing other users.
+3. Personas offer no guarantees of anonymity. Anyone can easily figure out your main account from your Persona by glancing at the browser address bar, as all profile and artwork links owned by Personas contain your main account's username.
 
 # Friends & Followers
 
