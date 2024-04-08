@@ -11,6 +11,7 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
   - [Markdown](#markdown)
   - [Tone Indicators](#tone-indicators)
 - [Persona Accounts](#persona-accounts)
+  - [Disclaimers](#disclaimers)
 - [Friends & Followers](#friends--followers)
   - [The Relationship Flow](#the-relationship-flow)
   - [A Note on Personas](#a-note-on-personas)
