@@ -126,11 +126,13 @@ When you receive a friend request from someone, you will be given the option to 
 
 Accepting a friend request elevates you both to 'Friends' status - and further unlocks the ability for the two of you to 'Request Contact'.
 
-Dismissing a friend request will hide it for you. The other member will continue to see their request as 'Pending'. You can view your pending friend requests on your [Friend Requests](https://sheezy.art/@me/friends/friend-requests) page.
+Dismissing a friend request will hide it for you. The other member will continue to see their request as 'Pending'. You can view your pending incoming friend requests on your [Friend Requests](https://sheezy.art/@me/friends/friend-requests) page.
 
 ### Contact
 
-When you send a contact request, your friend will receive a notification with an option to 'Accept' or 'Dismiss' the request - if they choose to accept, their chosen contact details will show against their summary in your 'Friends' page. From there, you can get in touch directly.
+When you send a contact request, your friend will receive a notification with an option to 'Accept' or 'Dismiss' the request. Upon accepting, the 'Private Contact Links' specified in their settings will now show on their profile, next to their 'Public Contact Links'.
+
+Dismissing a contact request will hide it for you. The other member will continue to see their request as 'Pending'. You can view your pending incoming contact requests on your [Contact Requests](https://sheezy.art/@me/contacts/contact-requests) page.
 
 #### A Note on Personas
 
