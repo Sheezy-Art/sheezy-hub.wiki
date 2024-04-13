@@ -1,3 +1,3 @@
-# Theme Builders
+# Themes
 
 This page is a WIP...
