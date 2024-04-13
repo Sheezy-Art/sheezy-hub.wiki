@@ -8,7 +8,7 @@
 
 # Coding safely
 
-When writing a user script, it's important to wait for the site to fully load first. To help you accomplish this, we have provided a event on the `Sheezy` variable that your code can listen to.
+When writing a user script, it's important to wait for the site to fully load first. To help you accomplish this, we have provided an event on the `Sheezy` variable that your code can listen to.
 
 If you attempt to execute code before the site is fully loaded, your changes will automatically be rolled back.
 
@@ -22,7 +22,6 @@ Sheezy.addEventListener(Sheezy.Events.Ready, () => {
 
 # Listening to button clicks
 Unfortunately, due to security reasons, attribute event listeners such as `onclick`, `onmouseenter`, etc. cannot be used.
-
 
 ```html
 <button onclick="myButtonFunction()">Click</button>
