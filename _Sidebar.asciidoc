@@ -5,6 +5,11 @@
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Original-Characters[Original Characters]
 ====
 
+== Developers
+====
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/UserScripts[UserScripts]
+====
+
 == Documentation
 ====
 . link:https://sheezy.art/faqs[FAQs]
