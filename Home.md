@@ -1,4 +1,7 @@
-_This wiki is a Work In Progress and does not represent final functionality._
+> 
+> [!NOTE]
+> This Wiki is a Work in Progress, and does not represent final functionality. Stay on the lookout for future changes!
+>
 
 ***
 
