@@ -34,6 +34,19 @@ async function main() {
 main();
 ```
 
+# Listening to button clicks
+Unfortunately, due to security reasons, attribute event listeners such as `onclick`, `onmouseenter`, etc. cannot be used.
+
+
+```html
+<button onclick="myButtonFunction()">Click</button>
+<script>
+function myButtonFunction() {
+alert('You clicked me!');
+}
+</script>
+```
+
 # Accessing user data
 ```js
 Sheezy.user
