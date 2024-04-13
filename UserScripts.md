@@ -18,7 +18,7 @@ Sheezy.addEventListener(Sheezy.Events.Ready, () => {
   // Add whatever you want here!
 
 });
-
+```
 
 # Listening to button clicks
 Unfortunately, due to security reasons, attribute event listeners such as `onclick`, `onmouseenter`, etc. cannot be used.
