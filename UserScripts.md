@@ -13,7 +13,7 @@ When writing a user script, it's important to wait for the site to fully load fi
 If you attempt to execute code before the site is fully loaded, your changes will automatically be rolled back.
 
 ```js
-Sheezy.addEventListener(Sheezy.Events.Ready, () => {
+window.Sheezy.addEventListener(window.Sheezy.Events.Ready, () => {
   console.log('The site is now ready to execute your custom code!');
   // Add whatever you want here!
 
