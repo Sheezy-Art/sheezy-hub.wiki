@@ -90,7 +90,7 @@ Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carr
 
 # Persona Accounts
 
-A **Persona** is the name given to Sheezy's **sub-accounts** system. Personas can be created using [Personas](https://sheezy.art/@me/account/personas) tab in your account settings. You're allowed to create a set number of Personas based on your current [Subscriber Tier](https://sheezy.art/subscribe). The free tier allows 5 Personas.
+A **Persona** is the name given to Sheezy's **sub-accounts** system. Personas can be created using the [Personas](https://sheezy.art/@me/account/personas) tab in your account settings. You're allowed to create a set number of Personas based on your current [Subscriber Tier](https://sheezy.art/subscribe). The free tier allows 5 Personas.
 
 Every Persona is essentially its own separate sub-account nested within your main account. You can upload artwork, leave comments, and interact with other users and Personas while a Persona is active. This is especially useful for [DID](https://en.wiktionary.org/wiki/dissociative_identity_disorder) systems, [OC](https://en.wiktionary.org/wiki/original_character) roleplaying, and advanced artwork categorisation.
 
