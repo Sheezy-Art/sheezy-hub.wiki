@@ -7,7 +7,7 @@ Alternatively, some services offer HTML embed code that you can paste into a [Cu
 Currently supported services are as follows:
 
 ## Most popular
-* X/Twitter
+* Twitter/X
 * YouTube
 * Ko-Fi
 * Instagram
