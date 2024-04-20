@@ -1,4 +1,4 @@
-== Pages
+== Users
 ====
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki[Home]
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block[Embed Block]
@@ -11,16 +11,11 @@
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Themes[Theme Developers]
 ====
 
-== Documentation
+== More
 ====
-. link:https://sheezy.art/faqs[FAQs]
-. link:https://sheezy.art/rules[Rules & Ratings]
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Acknowledgements[Acknowledgements]
 . link:https://sheezy.art/terms[Terms & Conditions]
-====
-
-== Support Us
-====
-. link:https://ko-fi.com/sheezy[Ko-Fi]
-. link:https://patreon.com/sheezy[Patreon]
-. link:https://www.paypal.com/donate/?hosted_button_id=D3HV3TT3CTLQY[PayPal]
+. link:https://sheezy.art/rules[Rules & Ratings]
+. link:https://sheezy.art/subscribe[Support us]
+. link:https://sheezy.art/faqs[FAQs]
 ====
