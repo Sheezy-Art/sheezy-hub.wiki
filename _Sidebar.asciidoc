@@ -13,7 +13,6 @@
 
 == More
 ====
-. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Acknowledgements[Acknowledgements]
 . link:https://sheezy.art/terms[Terms & Conditions]
 . link:https://sheezy.art/rules[Rules & Ratings]
 . link:https://sheezy.art/subscribe[Support us]
