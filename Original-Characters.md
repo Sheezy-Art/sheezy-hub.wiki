@@ -21,16 +21,9 @@ Character by [@legolegoparty129](https://sheezy.art/legolegoparty129)
 
 ## Etymology
 
-<figure>
-<blockquote>
-[The creator] was chatting in the discord about something and said “ME RN” but missed out the space and then just went off on one
-</blockquote>
-<footer>
-~ ry
-</footer>
-</figure>
+> **ry**: LegoLegoParty was chatting in the discord about something and said “ME RN” but missed out the space and then just went off on one
 
-It's a total coincidence that Sheezy would later come to run on a MERN stack; [MongoDB](https://www.mongodb.com/), [Express](https://expressjs.com/), [Remix](https://remix.run/) and [Node.js](https://nodejs.org/en).
+It's a total coincidence that Sheezy would later come to run on a MERN stack: [MongoDB](https://www.mongodb.com/), [Express](https://expressjs.com/), [Remix](https://remix.run/) and [Node.js](https://nodejs.org/en). At the time of naming, Sheezy was running good ol' PHP instead of MERN.
 
 ## Reference
 
