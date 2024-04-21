@@ -21,7 +21,7 @@ Character by [@legolegoparty129](https://sheezy.art/legolegoparty129)
 
 ## Etymology
 
-Sheezy runs on a MERN stack; [MongoDB](https://www.mongodb.com/), [Express](https://expressjs.com/), [Remix](https://remix.run/) and [Node.js](https://nodejs.org/en), and it's a lot of technogical wizardry.
+As far as anyone can remember, the creator just came up with the name randomly. It's a total coincidence that Sheezy would later come to run on a MERN stack; [MongoDB](https://www.mongodb.com/), [Express](https://expressjs.com/), [Remix](https://remix.run/) and [Node.js](https://nodejs.org/en).
 
 ## Reference
 
