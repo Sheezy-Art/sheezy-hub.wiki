@@ -3,6 +3,8 @@ Our creative community has come up with a number of unique characters you won't 
 # Sheemz – The Sheezy.Art Mascot
 Character by [@sebbotto](https://sheezy.art/sebbotto)
 
+[#sheemz Artworks on Sheezy.Art](https://sheezy.art/browse?q=%23sheemz)
+
 ## Etymology
 
 A bastardization of the site's name.
@@ -14,10 +16,10 @@ A bastardization of the site's name.
 
 ---
 
-[More Sheemz Artwork](https://sheezy.art/browse?q=%23sheemz)
-
 # Mern The Wizard
 Character by [@legolegoparty129](https://sheezy.art/legolegoparty129)
+
+[#mern Artworks on Sheezy.Art](https://sheezy.art/browse?q=%23mern)
 
 ## Etymology
 
@@ -34,7 +36,3 @@ It's a total coincidence that Sheezy would later come to run on a MERN stack: [M
 
 [Mern The Wizard and Jake The Dog](https://sheezy.art/legolegoparty129/gallery/jake-meets-mern-the-ultimate-crossover) (by [@legolegoparty129](https://sheezy.art/legolegoparty129))
 ![](https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/5fdd17fc-be2a-40c0-bcd2-f4562329dc1c)
-
----
-
-[More Mern Artwork](https://sheezy.art/browse?q=%23mern)
