@@ -1,4 +1,4 @@
-== Users
+== Wiki
 ====
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki[Home]
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block[Embed Block]
@@ -6,16 +6,10 @@
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Stream-Archive[Stream Archive]
 ====
 
-== Developers
-====
-. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/UserScripts[UserScript Developers]
-. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Themes[Theme Developers]
-====
-
 == More
 ====
 . link:https://sheezy.art/terms[Terms & Conditions]
 . link:https://sheezy.art/rules[Rules & Ratings]
-. link:https://sheezy.art/subscribe[Support us]
 . link:https://sheezy.art/faqs[FAQs]
+. link:https://sheezy.art/subscribe[Support us]
 ====
