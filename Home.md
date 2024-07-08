@@ -244,10 +244,11 @@ Below is a list of all available icons, listed in order of priority:
 | Icon | Description |
 |-|-|
 | Persona | The only icon [Persona Accounts](#persona-accounts) are able to have. |
-| Cake Day | Shows up on the anniversary of the day you joined Sheezy. |
-| Admin | [Administrative Team](https://sheezy.art/staff#administrative-team) member |
-| Moderator | [Moderation Team](https://sheezy.art/staff#moderation-team) member |
+| Cake Day | Shows up on the yearly anniversary of the day you joined Sheezy. |
+| Administrator | [Administrative Team](https://sheezy.art/staff#administrative-team) member |
 | Developer | [Development Team](https://sheezy.art/staff#development-team) member |
+| Social Media Team | [Social Team](https://sheezy.art/staff#social-media-team) member |
+| Moderator | [Moderation Team](https://sheezy.art/staff#moderation-team) member |
 | Technical Helper | [Technical Team](https://sheezy.art/staff#technical-team) member |
 | Helper | [Helper Team](https://sheezy.art/staff#helpers) member |
 | Investor | Subscriber tier |
