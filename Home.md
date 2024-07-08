@@ -233,29 +233,29 @@ Want to see some cool One Piece artwork? Type `#onepiece` into the search bar an
 
 <!-- Staff Ref: https://canary.discord.com/channels/1172529353834364979/1193684137358393424/1219308114722164798 -->
 
-We have a few icons that show up before your username. These typically indicate your level of support for the site.
+There are a few icons that show up before your username. These typically indicate your level of support for Sheezy.
 
-Icons stack on top of each other. If you subscribe to the site, your icon will be changed to one of the subscriber tiers instead of **Beta Tester**. If your subscription ever expires, you'll be reverted back to your previous **Beta Tester** icon.
+Icons stack on top of each other. If you subscribe to the site, your icon will be changed to one of the subscriber tiers instead of the minimum **Beta Tester** icon. If your subscription ever expires, you'll be reverted back to your previous **Beta Tester** icon.
 
-It's important to note that subscribing does not overwrite the previous icons - it simply layers on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was just simply just hidden by your subscriber icon stacking on top.
+It's important to note that subscribing does not overwrite the previous icons - it simply stacks on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was just simply just hidden by your subscriber icon stacking on top.
 
 Below is a list of all available icons, listed in order of priority:
 
 | Icon | Description |
 |-|-|
-| Persona | The only icon [Persona Accounts](#persona-accounts) are able to have. |
-| Cake Day | Shows up on the yearly anniversary of the day you joined Sheezy. |
-| Administrator | [Administrative Team](https://sheezy.art/staff#administrative-team) member |
-| Developer | [Development Team](https://sheezy.art/staff#development-team) member |
-| Social Media Team | [Social Team](https://sheezy.art/staff#social-media-team) member |
-| Moderator | [Moderation Team](https://sheezy.art/staff#moderation-team) member |
-| Technical Helper | [Technical Team](https://sheezy.art/staff#technical-team) member |
+| Persona | The only icon [Persona Accounts](#persona-accounts) are able to have |
+| Cake Day | Shows up on the yearly anniversary of the day you joined Sheezy |
+| Administrator | [Administrative Team](https://sheezy.art/staff#administrative-team) |
+| Developer | [Development Team](https://sheezy.art/staff#development-team) |
+| Social Media Team | [Social Media Team](https://sheezy.art/staff#social-media-team) |
+| Moderator | [Moderation Team](https://sheezy.art/staff#moderation-team) |
+| Technical Helper | [Technical Team](https://sheezy.art/staff#technical-team) |
 | Helper | [Helper Team](https://sheezy.art/staff#helpers) member |
-| Investor | Subscriber tier |
+| Investor | The maximum subscriber tier |
 | VIP | Subscriber tier |
 | Pro | Subscriber tier |
-| Basic | Subscriber tier | 
-| Beta Tester | The minimal icon every user has. |
+| Basic | The minimum subscriber tier | 
+| Beta Tester | The minimal icon every user has |
 
 <!-- Banned | Rarely used so commenting this out. Account banned for violating our ToC or Rules. -->
 <!-- Nitro Booster | Not implemented. Will be assigned to people who boost our Discord and link their account. -->
