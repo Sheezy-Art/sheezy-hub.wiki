@@ -29,7 +29,7 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 
 | Resource Type | Maximum Width (pixels) | Maximum Height (pixels) |
 |-|-|-|
-| **Artwork Image** | `4,000` | `4,000` |
+| **Artwork Image** | `4,096` | `4,096` |
 | **Artwork Thumbnail** | `400` | `400` |
 | **Pinboard Block Background** | `3,840` | `2,160` |
 | **Pinboard Pin** | `400` | `400` |
@@ -48,10 +48,10 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 
 **Online Tools**
 * [EZGif (GIF, animated PNG, WebP and AVIF files)](https://ezgif.com)
-* [FFMPEG Online (Video conversion and compression)](https://ffmpeg-online.vercel.app/?inputOptions=-i&output=output.mp4&outputOptions=)
+* [FFMPEG Online (Video conversion and compression)](https://ffmpeg-online.vercel.app)
 
 **Installable Applications**
-* [Caesium (Image compression for macOS and Windows)](https://saerasoft.com/caesium/#downloads)
+* [Caesium (Image compression for macOS and Windows)](https://saerasoft.com/caesium) ([Online Version](https://caesium.app/))
 * [Handbrake (Video conversion and compression for all platforms)](https://handbrake.fr)
 * [ImageOptim (Image compression for macOS)](https://imageoptim.com/mac)
 
@@ -211,13 +211,14 @@ Available artwork types are as follows:
 | Search Tag | Artwork Type |
 |-|-|
 | `<audio>` | Audio and music artworks |
-| `<game>` | HTML5 game artworks (not currently supported) |
 | `<gif>` | Animated GIF artworks |
 | `<image>` | Flat image artworks |
 | `<literature>` | Written word artworks |
-| `<model>` | 3D model artworks (not currently supported) |
 | `<swf>` | Adobe SWF artworks |
 | `<video>` | Animations, films and video artworks |
+
+<!-- | `<game>` | HTML5 game artworks (not currently supported) | -->
+<!-- | `<model>` | 3D model artworks (not currently supported) | -->
 
 ## Shuffle
 
