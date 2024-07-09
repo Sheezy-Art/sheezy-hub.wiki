@@ -86,7 +86,8 @@ Sheezy offers built-in support for [Tone Indicators](https://toneindicators.carr
 
 [Tone Indicators Masterlist](https://toneindicators.carrd.co/#masterlist)
 
-[<img width="360" alt="Tone Indicators Masterlist" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
+<!-- does not need alt text -->
+[<img width="360" alt="" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/e73e952b-53a5-4e0f-bd07-77f6a58dcc4b">](https://toneindicators.carrd.co/#masterlist)
 
 # Persona Accounts
 
@@ -99,6 +100,7 @@ If you wanted to, you could even create a Persona account and use it as your own
 You can quickly switch to any of your personas using your user dropdown menu.
 
 <!-- nobody will truly the appreciate the amount of inspect element put into this screenshot -->
+<!-- does not need alt text -->
 <img width="400" alt="" src="https://github.com/Sheezy-Art/sheezy-hub/assets/162844400/abaa50cc-65fd-480c-80fe-84585188f193">
 
 ## Disclaimers
@@ -224,6 +226,7 @@ Available artwork types are as follows:
 
 One really fun way of finding new artwork is by using Sheezy's **Shuffle Button**!
 
+<!-- does not need alt text -->
 <img width="200" alt="" src="https://github.com/Sheezy-Art/sheezy-hub/assets/145017198/3a62b1d9-961a-45d5-9991-c46a64f41bbc">
 
 Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and Personas, and will even match whatever you type into the search bar!
