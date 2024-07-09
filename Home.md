@@ -5,7 +5,7 @@
 
 ***
 
-This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may not cover everything. If you'd like to contribute, please feel free to open a new [Documentation Update Issue](https://github.com/Sheezy-Art/sheezy-hub/issues/new?assignees=&labels=documentation&projects=&template=documentation-update.md&title=%5BDOCS%5D+Documentation+Update...).
+This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may not cover everything. If you'd like to contribute, please feel free to open a new [Documentation Update Issue](https://github.com/Sheezy-Art/sheezy-hub/issues/new/choose).
 
 # Index
 - [Image Dimensions](#image-dimensions)
