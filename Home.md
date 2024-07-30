@@ -48,6 +48,7 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 
 **Online Tools**
 * [EZGif (GIF, animated PNG, WebP and AVIF files)](https://ezgif.com)
+* [Rotato video file compressor](https://tools.rotato.app/compress)
 * [FFMPEG Online (Video conversion and compression)](https://ffmpeg-online.vercel.app)
 
 **Installable Applications**
