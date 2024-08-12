@@ -102,7 +102,7 @@ If you wanted to, you could even create a Persona account and use it as your own
 ## Switching to a Persona
 To switch to a Persona, use the [Personas tab in Settings](https://sheezy.art/@me/account/personas).
 
-You can also quickly switch to any of your personas using your user dropdown menu.
+You can also quickly switch to any of your Personas using your user dropdown menu.
 <!-- nobody will truly the appreciate the amount of inspect element put into this screenshot -->
 <!-- does not need alt text -->
 <img width="400" alt="" src="https://github.com/Sheezy-Art/sheezy-hub/assets/162844400/abaa50cc-65fd-480c-80fe-84585188f193">
