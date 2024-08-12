@@ -1,6 +1,6 @@
 > 
 > [!NOTE]
-> This Wiki is a Work in Progress, and does not represent final functionality. Stay on the lookout for future changes!
+> The Wiki is a Work in Progress, and does not represent final functionality. Stay on the lookout for future changes!
 >
 
 ***
