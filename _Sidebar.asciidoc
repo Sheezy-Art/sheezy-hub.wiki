@@ -11,5 +11,5 @@
 . link:https://sheezy.art/terms[Terms & Conditions]
 . link:https://sheezy.art/rules[Rules & Ratings]
 . link:https://sheezy.art/faqs[FAQs]
-. link:https://sheezy.art/subscribe[Support us]
+. link:https://sheezy.art/subscribe[Subscribe]
 ====
