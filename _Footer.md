@@ -1,1 +1,1 @@
-*This wiki is a Work In Progress and does not represent final functionality.*
+*The Wiki is a Work in Progress, and does not represent final functionality. Stay on the look out for future changes!*
