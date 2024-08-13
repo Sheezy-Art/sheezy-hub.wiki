@@ -84,7 +84,7 @@ Because Markdown is an extension of HTML, you may also use HTML in place of Mark
 
 > [!NOTE]
 > Sheezy is a bit different from other sites with Markdown in the sense that HTML is allowed.
-> HTML is not typically allowed in Markdown for security reasons. However, this is not a problem for us because we have taken extra steps to properly sanitise and secure any HTML supplied by users.
+> HTML is not typically allowed in Markdown for security reasons, but this is not a problem for us because we have taken extra steps to properly sanitise and secure any HTML supplied by users.
 
 In the future, Sheezy will supply a few of its own Markdown tags to allow for the ability of mentioning users, and for embedding artwork thumbnails into posts.
 
