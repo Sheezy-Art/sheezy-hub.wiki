@@ -10,6 +10,9 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 # Index
 - [Image Dimensions](#image-dimensions)
 - [Max Upload Size](#max-upload-size)
+  - [Image Compression Tools](#image-compression-tools)
+    - [Online](#online)
+    - [Downloadable](#downloadable)
 - [Content Editing](#content-editing)
   - [Markdown](#markdown)
   - [Tone Indicators](#tone-indicators)
@@ -53,14 +56,16 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 
 The maximum upload size for all files is currently **50 Megabytes**. This applies to **all artwork types** as well as profile photos, background images, etc. If the file you're trying to upload is larger than the limit, it will simply be rejected by the uploader.
 
-If you're struggling to fit your artwork within the filesize limit, you can try compressing it using a relevant compression tool. Some examples of reliable compression tools are as follows;
+If you're struggling to fit your artwork within the filesize limit, you can try compressing it using a relevant compression tool. Some examples of reliable compression tools are as follows.
 
-**Online Tools**
+## Image Compression Tools
+
+### Online
 * [EZGif (GIF, animated PNG, WebP and AVIF files)](https://ezgif.com)
 * [Rotato video file compressor](https://tools.rotato.app/compress)
 * [FFMPEG Online (Video conversion and compression)](https://ffmpeg-online.vercel.app)
 
-**Installable Applications**
+### Downloadable
 * [Caesium (Image compression for macOS and Windows)](https://saerasoft.com/caesium) ([Online Version](https://caesium.app/))
 * [Handbrake (Video conversion and compression for all platforms)](https://handbrake.fr)
 * [ImageOptim (Image compression for macOS)](https://imageoptim.com/mac)
