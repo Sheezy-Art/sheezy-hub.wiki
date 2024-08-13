@@ -33,6 +33,9 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 >
 > Despite this, it is still recommended to export images with the appropriate dimensions from the get-go to avoid any quality loss or unexpected scaling from automatic resizing.
 
+> [!WARNING]
+> Automatic resizing of animated GIFs is known to be problematic. If you encounter artifacts when uploading GIFs (notably in username decorations where the limit is tiny), make sure you are following these limits.
+
 | Resource Type | Maximum Width (pixels) | Maximum Height (pixels) |
 |-|-|-|
 | **Artwork Image** | `4,096` | `4,096` |
