@@ -74,9 +74,16 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 
 ### Markdown
 
-Throughout the site, you will likely encounter the Markdown Editor at some point. This looks like a glorified text area with a 'Preview' pane and a few buttons along its toolbar.
+Throughout the site, you will likely encounter a **Markdown Editor** at some point. This looks like a glorified text area with a **Preview** pane and a few buttons along its toolbar.
 
-Markdown is a text editing standard that utilises certain special characters to emphasise text in different ways. You can read more about the Markdown editing standard [Here](https://commonmark.org/help/).
+Markdown is an extended version of HTML utilsed by many websites. It allows you to use certain special characters to emphasise text in a variety of ways.
+
+There are many standards of Markdown in use on the internet, but Sheezy uses CommonMark. [Visit CommonMark's website to see supported features.](https://commonmark.org/help/)
+
+Because Markdown is an extension of HTML, you may also use HTML in place of Markdown whenever you see a **Markdown Editor**.
+
+> [!NOTE]
+> Sheezy is a bit different from other sites with Markdown support in the sense that HTML is allowed. Sites do not typically allow HTML in Markdown, usually for security reasons. Security is not a problem for Sheezy, because we have taken extra steps to properly sanitize and secure any embedded HTML supplied by users.
 
 In the future, Sheezy will supply a few of its own Markdown tags to allow for the ability of mentioning users, and for embedding artwork thumbnails into posts.
 
