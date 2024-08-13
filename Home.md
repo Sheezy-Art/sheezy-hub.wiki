@@ -28,6 +28,11 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 
 # Image Dimensions
 
+> [!NOTE]
+> These are not hard limits – if you upload an image that exceeds the limit, it will be resized automatically.
+>
+> Despite this, it is still recommended to export images with the appropriate dimensions from the get-go to avoid any quality loss or unexpected scaling from automatic resizing.
+
 | Resource Type | Maximum Width (pixels) | Maximum Height (pixels) |
 |-|-|-|
 | **Artwork Image** | `4,096` | `4,096` |
