@@ -78,7 +78,7 @@ Throughout the site, you will likely encounter a **Markdown Editor** at some poi
 
 Markdown is an extended version of HTML utilsed by many websites. It allows you to use certain special characters to emphasise text in a variety of ways.
 
-There are many standards of Markdown in use on the internet, but Sheezy uses CommonMark. [Visit CommonMark's website to see what you can use on Sheezy.](https://commonmark.org/help/)
+There are many standards of Markdown in use on the internet, but Sheezy uses CommonMark. Visit [CommonMark's website](https://commonmark.org/help) to see what you can use on Sheezy.
 
 Because Markdown is an extension of HTML, you may also use HTML in place of Markdown whenever you see a **Markdown Editor**.
 
