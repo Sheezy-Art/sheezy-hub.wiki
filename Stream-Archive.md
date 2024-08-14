@@ -2,6 +2,8 @@
 - [4th August 2024](<https://youtu.be/nykA2Fi5DL4>)
 - [2nd August 2024](<https://youtu.be/vikcpMJ_V-I>)
 - [28th July 2024](<https://youtu.be/s1cT2uKQ2l4>)
+- **21st July 2024**: No VOD Available
+- **14th July 2024**: Skipped
 - [7th July 2024](<https://youtu.be/e-d2hUj0GY0>)
 - [30th June 2024](<https://youtu.be/ogajBo-QYww>)
 - [24th June 2024](<https://youtu.be/ED6PrRLn_IU>)
