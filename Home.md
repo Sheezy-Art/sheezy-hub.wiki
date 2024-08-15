@@ -61,15 +61,15 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 ## Compression Tools
 
 ### Online
-* [Rotato video file compressor](https://tools.rotato.app/compress)
-* [Caesium Image Compressor](https://caesium.app/)
-* [EZGif (GIF, animated PNG, WebP and AVIF files)](https://ezgif.com)
-* [FFMPEG Online (Advanced multi-format conversion and compression)](https://ffmpeg-online.vercel.app)
+* [Rotato Video Compressor](https://tools.rotato.app/compress)
+* [Caesium Image Compressor](https://caesium.app)
+* [Ezgif (GIF, animated PNG, WebP, and AVIF files)](https://ezgif.com)
+* [FFMPEG Online (Advanced conversion and compression for images and videos)](https://ffmpeg-online.vercel.app)
 
 ### Downloadable
 * [Caesium (Image compression for macOS and Windows)](https://saerasoft.com/caesium)
 * [ImageOptim (Image compression for macOS)](https://imageoptim.com/mac)
-* [Handbrake (Video conversion and compression for all platforms)](https://handbrake.fr)
+* [Handbrake (Multi-platform video conversion and compression)](https://handbrake.fr)
 
 # Content Editing
 
