@@ -10,7 +10,7 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 # Index
 - [Image Dimensions](#image-dimensions)
 - [Max Upload Size](#max-upload-size)
-  - [Image Compression Tools](#image-compression-tools)
+  - [Compression Tools](#compression-tools)
     - [Online](#online)
     - [Downloadable](#downloadable)
 - [Content Editing](#content-editing)
@@ -58,7 +58,7 @@ The maximum upload size for all files is currently **50 Megabytes**. This applie
 
 If you're struggling to fit your artwork within the filesize limit, you can try compressing it using a relevant compression tool. Some examples of reliable compression tools are as follows.
 
-## Image Compression Tools
+## Compression Tools
 
 ### Online
 * [EZGif (GIF, animated PNG, WebP and AVIF files)](https://ezgif.com)
