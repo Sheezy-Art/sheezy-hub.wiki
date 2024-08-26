@@ -26,6 +26,9 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
   - [Custom Content](#custom-content)
   - [Embed](#embed)
 - [Search](#search)
+  - [Filters](#filters)
+  - [Sort keys](#sort-keys)
+  - [Artwork types](#artwork-types)
   - [Shuffle](#shuffle)
 - [Username Icons](#username-icons)
 
@@ -202,9 +205,12 @@ This section has moved to [Embed Block](https://github.com/Sheezy-Art/sheezy-hub
 
 # Search
 
-Sheezy's search engine utilises some common text patterns to make searching for artworks quick and painless. You can use the following formats to filter data:
+Sheezy's search engine utilises some common text patterns to make searching for artworks quick and painless.
 
-| Format | Example | Effect |
+## Filters
+Available filters are as follows:
+
+| Filter | Example | Effect |
 |-|-|-|
 | `following` or `+` | | Will show items from artists you follow |
 | `liked`, `<3` or `❤️` | | Will show items that you have liked
@@ -224,6 +230,7 @@ Likewise, adding `-following` or `-liked` will **exclude** items from artists yo
 
 _**Note:** If you want to search for literal text within the title or description of an item, you can wrap your search terms in single or double quotes like so: `<image> @fae_line 'a happy pomsom'`. Unescaped search terms will automatically become tags._
 
+## Sort keys
 Available sort keys are as follows:
 
 | Sort Key | Effect |
@@ -234,16 +241,17 @@ Available sort keys are as follows:
 | `>trending` | Will display the currently trending items that match the search terms |
 | `>views` | Will display the most viewed items at the top |
 
+## Artwork types
 Available artwork types are as follows:
 
 | Search Tag | Artwork Type |
 |-|-|
-| `<audio>` | Audio and music artworks |
-| `<gif>` | Animated GIF artworks |
-| `<image>` | Flat image artworks |
-| `<literature>` | Written word artworks |
-| `<swf>` | Adobe SWF artworks |
-| `<video>` | Animations, films and video artworks |
+| `<audio>` | Audio and music |
+| `<gif>` | Animated GIF (no audio) |
+| `<image>` | Images and photography |
+| `<literature>` | Written word |
+| `<swf>` | Flash/Adobe SWF |
+| `<video>` | Animations, films, and video |
 
 <!-- | `<game>` | HTML5 game artworks (not currently supported) | -->
 <!-- | `<model>` | 3D model artworks (not currently supported) | -->
