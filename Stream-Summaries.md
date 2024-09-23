@@ -38,7 +38,7 @@
 - The last 30 days of artwork art sorted by `likes ÷ views`
 
 - 🪲 Bugfixing is coming along well, with only about 40 or so left in the current bug queue
-  - A **tentative** date of <t:1705687200:d> is an anticipated target date for **public beta**
+  - A **tentative** date of Friday, 19 January 2024 18:00:00 is an anticipated target date for **public beta**
 - Public beta does not mean no more bugs, there will likely be more once we open! Please expect this and report bugs if encountered and not already reported!
 
 - 🗹 **New additions that need to be made before public release:**
