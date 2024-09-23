@@ -1,6 +1,41 @@
-# 1st November 2023
+*This page contains historic stream summaries that were posted directly to Discord.*
 
-## Sheezy Stream Roundup!
+---
+
+# 1st January 2024
+
+Hey everyone!
+We have a roundup of the last stream here for anyone who couldn't attend ^^
+
+THANK YOU once more to all of our supporters. We couldn't do this without you! Lets get into it! 
+
+## **Main soft-launch talking points**
+- **The supporter soft launch went live!** Things are relatively stable at the moment! There's nearly 100 active users as of writing this up, and you've all been uploading a lot of beautiful art. The mod team has been hard at work _eating it all_ like spaghetti in the mod queue 
+- **If you want to enter the supporter beta, here's how!** If you're feeling unhappy with missing out on the beta - worry not! Check out the #welcome channel to see how you can support us, and in doing so, gain access to the supporter beta. One-off donations work just like the monthly subscriptions - but please keep in mind that _discord boosts_ do not!
+- **For those of you patiently waiting,** Things are going well so far! We're still thinking that the more open beta will roll out in a couple weeks. If this changes, we'll try to let you all know ASAP. As a reminder, when it does open up, access will go to **previous users first**, and then roll out to new users from there. We are still planning on doing this in stages on an as-needs basis.
+- **If you're in the beta now, please continue to help us smash bugs!** You can report any bugs you encounter in the [Github](https://github.com/Sheezy-Art/sheezy-hub/issues), and that helps us keep track. If you're unsure if something is a bug or a feature, feel free to check in the <#1191539111987777547> channel or search the github to see if your issue has already been reported. We ask you to double check - but if it gets double reported that's okay - it's better to catch it than not! 🪲
+
+## Features Featured....?!
+- **Pin Boards, Cursors, and Embeds...oh my 😳 ** Ry took a good chunk of time going over profile customization. We've already seen some beautiful and creative custom cursors, pinboards, and stamp collections from so many of you!!
+ - **Features gone over include**: Custom font uploads for **pro** subscribers (and basic font changes for all users), Custom cursors, General profile customization and transparency options, Saving blocks for later, Pinboards (and their unlimited number of pins...), Embed support, and more....
+ - Keep in mind that with every new feature implemented, we anticipate a good handful of bugs to slip in with them! Report anything wonky - we'll try to get to it as soon as we're able to :]
+- **Future Features....** Some future features we talked about in the stream include.... Pinboard Layer support (Teased for future), Transferring art between main account and personas (in Dev), Journal Templates (low priority, but in Dev), Click to Zoom (in Dev), Following Tags (possibility being considered, but very low priority at this time).
+ - These features are subject to change, delays, or restructuring as needed! They do not have set implementation dates at this time.
+- **Other useful tricks,** Shuffle is a search function that takes you to a random artwork! This honors your tagged blocklist terms and rating settings. It currently really likes showing art from users you already follow - or even your own - but this is a known bug! It's simply celebrating what you love 😌 (JOKE) Ry also went over a small but handy convenience; Drag and drop from your desktop works for uploading art.
+
+## Other housekeeping!
+ - All users who had an account previously will re-enter to find things as they left them. You will need to **manually make your profile visible to others** in your account settings once you get access to your account! Most users have waited to get their profiles nice and set up, and to prune their galleries, before doing so :] It's up to you!
+ - 3D Object and HTML5 Game support are not yet implemented. We're working towards having this available post launch, later down the line.
+ - The spotlight art at the top left won't change until our Awards feature is added in!
+ - This wasn't mentioned in the stream, but is worth mentioning here. We are working on making a visual aide for ratings, to make it easier for our visual learners to understand the differences language doesn't always easily convey :] This might take a bit of time since I'm the one doing it, but in the mean time feel free to ask any of our mods if you are ever confused!
+
+And one more big THANK YOU to our beloved mod-secretaries who take lovely notes and make it possible for me to write these up!! ✨ ✨
+
+- [Ellteo](https://sheezy.art/ellteo)
+
+---
+
+# 1st November 2023
 
 Hey folks! Thank you to all who were able to attend the stream yesterday! 
 
@@ -79,6 +114,4 @@ WHEW. The stream was roughly 3 hours and much of it was spent discussing plans a
 
 That’s it for now. If you notice we’ve missed anything important here, feel free to ping me and I’ll see about adding it here when I get the chance! Thanks for reading, having a great day folks!!
 
----
-
-Summary by [Ellteo](https://sheezy.art/ellteo)
+- [Ellteo](https://sheezy.art/ellteo)
