@@ -2,6 +2,43 @@
 
 ---
 
+# 26th January 2024
+
+## Stream Notes
+Compiled lovingly by [Rat](https://sheezy.art/brodent) :) <3
+
+### 📖 Literature support is coming! (Soon!)
+- Literature will be **markdown-based**
+- Max wordcount: **5000** words
+- HTML does **NOT** count towards wordcount
+
+### 🚀 Feb 1st is still the launch date for PUBLIC BETA (previous users only)🚀 
+- Special sheezy stream on **Thursday, 1 February 2024 19:00:00** to celebrate the launch
+
+### 🛠️ Working on: New uploader
+- Basic user upload limit will be 5 artwork uploads/day and 5 journals
+ - - This includes personas
+- **Basic sub:** 10/day
+- **Pro:** 15/day
+- **VIP:** 20/day
+- **Investors:** 100/day
+- *This will only last during Open Beta, will be lifted by end of 2024 when the site fully opens*
+
+### ⭐ Goals before Launch (in order of priority)
+- Finish uploader rebuild
+- Build the Feed
+- Customizable homepage
+- Fix as many issues in Github as possible
+- Fix profile block problems
+
+- **Thursday**
+- - Migrating from **sheezy.dev** to **sheezy.art**
+- - At that point the site will be viewable to the public, BUT registration will be disabled and only previous members of the site will be able to get in.
+
+- **🏆 This month’s challenge entries are due on the 31st, get your entries in to get an exclusive badge!**
+
+---
+
 # 13th January 2024
 
 *Compiled by [Exlimixia](https://sheezy.art/exlimixia) and [Rat](https://sheezy.art/brodent)*
