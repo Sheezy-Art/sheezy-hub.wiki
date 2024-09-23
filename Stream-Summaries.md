@@ -47,6 +47,9 @@
   - **ModMail**: Notification that will allow interaction between user and moderator in regards to an artwork. This will be visible only to staff and you so that we no longer have to leave public comments re: moderation of pieces on your work
     - Mods will also have the ability to lock ratings, enforce tags and titles and descriptions of artwork in the event something is changed by a staff member and user changes it back or puts something offensive in. We dont anticipate needing to use it, but this is something implemented to keep the userbase safe in the even a user is being troublesome
     - The tag enforcement will not be used for unimportant tags (For example, if your character is purple and you dont put #purple we arent going to come for you, but if an artwork has something potentially triggering, such as a gun that isnt tagged #gun, we may enforce that tag to help users that have #gun on their blacklist avoid seeing it.
+- If your work has received a moderator comment and you do not wish to see on your artwork, you are allowed to hide it.
+
+- 🎁 **Subscription gifting is a planned feature** - you will be able to purchase a subscription and then reassign it to the user you wish to gift it!
 
 ---
 
@@ -61,7 +64,7 @@ THANK YOU once more to all of our supporters. We couldn't do this without you! L
 - **The supporter soft launch went live!** Things are relatively stable at the moment! There's nearly 100 active users as of writing this up, and you've all been uploading a lot of beautiful art. The mod team has been hard at work _eating it all_ like spaghetti in the mod queue 
 - **If you want to enter the supporter beta, here's how!** If you're feeling unhappy with missing out on the beta - worry not! Check out the #welcome channel to see how you can support us, and in doing so, gain access to the supporter beta. One-off donations work just like the monthly subscriptions - but please keep in mind that _discord boosts_ do not!
 - **For those of you patiently waiting,** Things are going well so far! We're still thinking that the more open beta will roll out in a couple weeks. If this changes, we'll try to let you all know ASAP. As a reminder, when it does open up, access will go to **previous users first**, and then roll out to new users from there. We are still planning on doing this in stages on an as-needs basis.
-- **If you're in the beta now, please continue to help us smash bugs!** You can report any bugs you encounter in the [Github](https://github.com/Sheezy-Art/sheezy-hub/issues), and that helps us keep track. If you're unsure if something is a bug or a feature, feel free to check in the <#1191539111987777547> channel or search the github to see if your issue has already been reported. We ask you to double check - but if it gets double reported that's okay - it's better to catch it than not! 🪲
+- **If you're in the beta now, please continue to help us smash bugs!** You can report any bugs you encounter in the [Github](https://github.com/Sheezy-Art/sheezy-hub/issues), and that helps us keep track. If you're unsure if something is a bug or a feature, feel free to check in the #issues channel or search the github to see if your issue has already been reported. We ask you to double check - but if it gets double reported that's okay - it's better to catch it than not! 🪲
 
 ## Features Featured....?!
 - **Pin Boards, Cursors, and Embeds...oh my 😳 ** Ry took a good chunk of time going over profile customization. We've already seen some beautiful and creative custom cursors, pinboards, and stamp collections from so many of you!!
