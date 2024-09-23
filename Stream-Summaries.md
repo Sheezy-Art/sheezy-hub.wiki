@@ -2,6 +2,54 @@
 
 ---
 
+# 13th January 2024
+
+*Compiled by [Exlimixia](https://sheezy.art/exlimixia) and [Rat](https://sheezy.art/brodent)*
+
+- 🖼️ **Gallery and Shuffle buttons should now be fixed!** 🔀
+
+- 🚫 If you **do not** want your work to show up in the featured Spotlight, there is an option in **Account Settings > Content Settings > Allow my artwork to be featured in spotlight** (You can toggle this on or off depending)
+  - There is also a similar toggle in this section to allow you to have your artwork show up in the Trending sections of the site (or not!)
+  - This means your artwork will not show up in the sheezy stream’s opening “hallway” animations
+  - If you want your artwork to have the potential to show, you must both have these settings toggled to ‘on’ and have your privacy settings set to ‘visible’ 
+
+- 🪲 **Bugfix: In the browse page, you can sort by random order to get a random selection of art submissions to view!**
+  - Clicking “update filters” button will re-randomize the art submissions! This is not powered by an algorithm which means this can be useful for discovering new, and even old artwork!
+    - You can also tag this (For example, if you wanted to view only Sheemz artwork but in random order, you can Add the #Sheemz tag to the Tags section, while random order is selected in the ‘Sort’ section!
+
+- 🗒️ **Tags are now showing in journals** (1 tag required)
+  - This currently does nothing but once the **Feed** page is completed, **Journals will be searchable**.
+
+- 📰 The Feed page will be customizable, with the ability to **create tabs and provide a search query for each tab (An images tab, videos, animation, or even certain tags or artist(s)**
+
+- 🏆 **Awards are now implemented and have a new fancy look!** (mousing over an award will give it a moving, 3D effect!)
+  - Subscribers and Staff members will be able to give out awards
+  - Awards are refreshed monthly, and the higher your subscriber tier, the more you will be able to give out
+  - VIP+ members will be able to create their own awards! (This is a future feature)
+
+- 🗨️ You can now **edit comments**
+  - **Admins and mods** can also edit comments
+  - You can also **hide** comments if you do not want specific ones shown
+  - Comment edit history can be viewed by everyone 
+
+- /pos: In Account settings, there is a setting for enabling **tone indicators** (if you cannot see them and would like to use them)
+
+- 📈 **How does trending work?**
+- The last 30 days of artwork art sorted by `likes ÷ views`
+
+- 🪲 Bugfixing is coming along well, with only about 40 or so left in the current bug queue
+  - A **tentative** date of <t:1705687200:d> is an anticipated target date for **public beta**
+- Public beta does not mean no more bugs, there will likely be more once we open! Please expect this and report bugs if encountered and not already reported!
+
+- 🗹 **New additions that need to be made before public release:**
+  - **Awards** - awardable to art, journals and profiles
+  - **Update of the Ratings** (Polls are available for input)
+  - **ModMail**: Notification that will allow interaction between user and moderator in regards to an artwork. This will be visible only to staff and you so that we no longer have to leave public comments re: moderation of pieces on your work
+    - Mods will also have the ability to lock ratings, enforce tags and titles and descriptions of artwork in the event something is changed by a staff member and user changes it back or puts something offensive in. We dont anticipate needing to use it, but this is something implemented to keep the userbase safe in the even a user is being troublesome
+    - The tag enforcement will not be used for unimportant tags (For example, if your character is purple and you dont put #purple we arent going to come for you, but if an artwork has something potentially triggering, such as a gun that isnt tagged #gun, we may enforce that tag to help users that have #gun on their blacklist avoid seeing it.
+
+---
+
 # 1st January 2024
 
 Hey everyone!
