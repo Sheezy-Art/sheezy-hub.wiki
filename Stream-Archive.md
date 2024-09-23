@@ -29,7 +29,7 @@
 - [26th January 2024](<https://youtu.be/aSdXkNThl5I>)
 - [13th January 2024](<https://youtu.be/Zcco2qLgztw>)
 - [6th January 2024](<https://youtu.be/oFLluv3opZs>)
-- [1st January 2024](<https://youtu.be/oZm7FP2XzuM>)
+- [1st January 2024](<https://youtu.be/oZm7FP2XzuM>) ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Stream-Summaries#1st-january-2024))
 - [16th December 2023](<https://youtu.be/qjfhoBtZboY>)
 - [9th December 2023](<https://youtu.be/cablEoRozm8>)
 - [30th November 2023](<https://youtu.be/-OmKsPx-6sU>)
