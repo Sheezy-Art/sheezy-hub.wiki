@@ -4,7 +4,6 @@
 
 # 26th January 2024
 
-## Stream Notes
 Compiled lovingly by [Rat](https://sheezy.art/brodent) :) <3
 
 ### 📖 Literature support is coming! (Soon!)
