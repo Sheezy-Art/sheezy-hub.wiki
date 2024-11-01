@@ -1,3 +1,4 @@
+- [1st November 2024](<https://youtu.be/RVZlVgyKK_0>)
 - [25th October 2024](<https://youtu.be/mae-4VomHmI>)
 - [4th October 2024](<https://youtu.be/pNRIqgOejQI>)
 - [29th September 2024](<https://youtu.be/xdlIxJvBnnU>)
