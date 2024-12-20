@@ -273,7 +273,7 @@ Want to see some cool One Piece artwork? Type `#onepiece` into the search bar an
 
 There are a few icons that show up before your username. These typically indicate your level of support for Sheezy. The minimum is **Beta Tester**, as Sheezy is currently in its Public Beta phase.
 
-You can only have one icon displayed at once, and they stack on top of each other, with higher-tier icons showing before lower-tier icons.
+You can only have one icon displayed at once, and they stack on top of each other, with higher-tier icons showing before lower-tier icons. You aren't able to choose what icon is displayed; that's automatically decided based on the tier list below.
 
 If you subscribe to the site, your icon will be changed to the one for your subscriber tier, as opposed to the minimum **Beta Tester** icon. If your subscription expires, you'll be reverted back to your original **Beta Tester** icon.
 
