@@ -42,6 +42,10 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 > [!WARNING]
 > Automatic resizing of animated GIFs is known to cause problems. If you encounter artifacts when uploading GIFs (notably in username decorations where the limit is small), make sure you are following these limits.
 
+<!-- TODO: i don't think gifs are limited to 4096x4096 -->
+<!-- TODO: what is the resolution limit for videos? -->
+<!-- TODO: are there limits to video codecs? -->
+
 | Resource Type | Maximum Width (pixels) | Maximum Height (pixels) |
 |-|-|-|
 | **Artwork Image** | `4,096` | `4,096` |
