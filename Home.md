@@ -275,7 +275,7 @@ There are a few icons that show up before your username. These typically indicat
 
 Icons stack on top of each other. If you subscribe to the site, your icon will be changed to one of the subscriber tiers instead of the minimum **Beta Tester** icon. If your subscription ever expires, you'll be reverted back to your previous **Beta Tester** icon.
 
-It's important to note that subscribing does not overwrite the previous icons - it simply stacks on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was just simply just hidden by your subscriber icon stacking on top.
+It's important to note that subscribing does not overwrite the previous icons - it simply stacks on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was simply just hidden by your subscriber icon stacking on top.
 
 Below is a list of all available icons, listed in order of priority:
 
