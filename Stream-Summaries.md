@@ -1,4 +1,4 @@
-*This page contains historic stream summaries that were posted directly to Discord.*
+*This page contains historic stream summaries that were posted directly to Discord. [Current summaries can be viewed at this link.](https://sheezy.art/news/category/stream-summaries)
 
 ---
 
