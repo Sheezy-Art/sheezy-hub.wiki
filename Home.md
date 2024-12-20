@@ -271,13 +271,15 @@ Want to see some cool One Piece artwork? Type `#onepiece` into the search bar an
 
 <!-- Staff Ref: https://canary.discord.com/channels/1172529353834364979/1193684137358393424/1219308114722164798 -->
 
-There are a few icons that show up before your username. These typically indicate your level of support for Sheezy.
+There are a few icons that show up before your username. These typically indicate your level of support for Sheezy. The minimum is **Beta Tester**, as Sheezy is currently in its Public Beta phase.
 
-Icons stack on top of each other. If you subscribe to the site, your icon will be changed to one of the subscriber tiers instead of the minimum **Beta Tester** icon. If your subscription ever expires, you'll be reverted back to your previous **Beta Tester** icon.
+You can only have one icon displayed at once, and they stack on top of each other, with higher-tier icons showing before lower-tier icons.
 
-It's important to note that subscribing does not overwrite the previous icons - it simply stacks on top of them. For example: If you subscribed during our current beta testing phase, and your subscription expired sometime after our public launch, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was simply just hidden by your subscriber icon stacking on top.
+If you subscribe to the site, your icon will be changed to the one for your subscriber tier, as opposed to the minimum **Beta Tester** icon. If your subscription expires, you'll be reverted back to your original **Beta Tester** icon.
 
-Below is a list of all available icons, listed in order of priority:
+It's important to note that subscribing does not overwrite the previous icons - it simply stacks on top of them. For example, if you subscribed during our current beta testing phase, and your subscription expired sometime after the official release, you'll still get to keep the **Beta Tester** icon. This is because the **Beta Tester** icon is permanent and never leaves your account, it was merely hidden by your subscriber icon stacking on top.
+
+Below is a list of all available icons, listed in order of tier:
 
 | Icon | Description |
 |-|-|
