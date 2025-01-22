@@ -13,7 +13,7 @@ Currently supported services are as follows:
 * Instagram
 * Spotify
 * Tumblr
-* Imgur
+* ~~Imgur~~ (Currently Broken)
 * SoundCloud
 * Bandcamp
 * Twitch
@@ -27,7 +27,7 @@ Currently supported services are as follows:
 * DailyMotion
 * DeviantArt
 * Flickr
-* Imgur
+* ~~Imgur~~ (Currently Broken)
 * Instagram
 * Issuu
 * Kickstarter
