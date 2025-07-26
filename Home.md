@@ -81,9 +81,9 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 
 # Video Formats
 
-The only supported video format at this time is MP4. WebM and Apple MOV aren't supported at this time.
+The only supported video format is MP4. WebM and Apple MOV aren't supported at this time.
 
-We don't limit which MP4 codec you can use, but H.264 is recommended for the widest compatibility. If your video is encoded in H.265/HEVC, it will not be playable on Firefox. If your video is encoded in AV1, it will not be playable on older Apple devices.
+We don't limit which MP4 codec you can use, but H.264 is recommended for the widest compatibility. Firefox can't play H.265/HEVC, and older Apple devices can't play AV1.
 
 # Content Editing
 
