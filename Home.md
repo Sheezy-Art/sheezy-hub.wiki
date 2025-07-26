@@ -13,6 +13,7 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
   - [Compression Tools](#compression-tools)
     - [Online](#online)
     - [Downloadable](#downloadable)
+- [Video Formats](#video-formats)
 - [Content Editing](#content-editing)
   - [Markdown](#markdown)
   - [Tone Indicators](#tone-indicators)
@@ -35,12 +36,12 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 # Image Dimensions
 
 > [!NOTE]
-> These are not hard limits – if you upload an image that exceeds the limit, it will be resized automatically.
+> If you upload an image that exceeds the limits, it will be resized automatically.
 >
-> Despite this, it is still recommended to export images with the appropriate dimensions from the get-go to avoid any quality loss or unexpected scaling from automatic resizing.
+> We recommend exporting images with the appropriate dimensions from the get-go to avoid any quality loss or unexpected scaling from automatic resizing.
 
 > [!WARNING]
-> Automatic resizing of animated GIFs is known to cause problems. If you encounter artifacts when uploading GIFs (notably in username decorations where the limit is small), make sure you are following these limits.
+> Automatic resizing of animated GIFs is known to cause problems. If you upload an animated GIF and it doesn't look quite right, make sure you're following these limits.
 
 <!-- TODO: i don't think gifs are limited to 4096x4096 -->
 <!-- TODO: what is the resolution limit for videos? -->
@@ -77,6 +78,12 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 * [Caesium (Image compression for macOS and Windows)](https://saerasoft.com/caesium)
 * [ImageOptim (Image compression for macOS)](https://imageoptim.com/mac)
 * [Handbrake (Multi-platform video conversion and compression)](https://handbrake.fr)
+
+# Video Formats
+
+The only supported video format at this time is MP4. WebM and Apple MOV aren't supported at this time.
+
+We don't limit which MP4 codec you can use, but H264 is recommended for the widest compatibility. If your video is encoded in H265/HEVC, it will not be playable on Firefox. If your video is encoded in AV1, it will not be playable on older Apple devices.
 
 # Content Editing
 
