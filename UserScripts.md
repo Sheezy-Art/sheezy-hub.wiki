@@ -3,7 +3,7 @@
 
 # UserScripts
 
-UserScripts let you augment the way Sheezy works by injecting custom code. Sheezy doesn't have built-in support for running UserScripts, so you need a third-party manager such as [Violentmonkey](https://violentmonkey.github.io/) for Chrome and Firefox, or [Userscripts for Safari](https://itunes.apple.com/us/app/userscripts/id1463298887). You can find UserScripts written by the community on [Greasy Fork](https://greasyfork.org/en/scripts?q=sheezy.art) or write your own.
+UserScripts let you augment the way Sheezy works by injecting custom code. Sheezy doesn't have built-in support for running UserScripts, so you need a third-party manager. [Violentmonkey](https://violentmonkey.github.io/) works on most browsers, but for Safari, there is the [Userscripts extension](https://itunes.apple.com/us/app/userscripts/id1463298887). You can find UserScripts written by the community on [Greasy Fork](https://greasyfork.org/en/scripts?q=sheezy.art) or write your own.
 
 Writing a UserScript is quite different from writing scripts as part of your own website. Sheezy includes a global variable that allows you to more easily modify the site. This document walks you through some of the differences and teaches you how to make use of the `Sheezy` variable.
 
