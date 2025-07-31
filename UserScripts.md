@@ -5,6 +5,10 @@
 
 UserScripts let you augment the way Sheezy works by injecting custom code. Sheezy doesn't have built-in support for running UserScripts, so you need a third-party manager such as [Violentmonkey](https://violentmonkey.github.io/) for Firefox. You can find UserScripts written by the community on [Greasyfork](https://greasyfork.org/en/scripts?q=sheezy.art) or write your own.
 
+Writing a UserScript is quite different from writing scripts as part of your own website, this document walks you through some of the differences.
+
+Sheezy includes a global variable that allows you to have deeper integration into page modifications.
+
 ## Prerequisites
 * A UserScript manager
 * At least a basic knowledge of JavaScript programming
