@@ -1,20 +1,15 @@
 # This feature is not implemented yet.
-<img src="" height="1000px;">
-
-> 
-> [!NOTE]
-> This page describes a future feature and is not implemented in any way.
->
+<img src="" height="1000" alt>
 
 ## Coding safely
 
-When writing a user script, it's important to wait for the site to fully load first. To help you accomplish this, we have provided an event on the `Sheezy` variable that your code can listen to.
+When writing a UserScript, it's important to wait for the page to fully load first. To help you accomplish this, we have provided an event on the `Sheezy` variable that your code can listen to.
 
-If you attempt to execute code before the site is fully loaded, your changes will be automatically rolled back, and the page will harshly flash white as it rolls back your changes.
+If you attempt to run code before the page is fully loaded, your changes will be automatically rolled back.
 
 ```js
 Sheezy.addEventListener(Sheezy.Ready, () => {
-  console.log('The site is now ready to execute your custom code!')
+  console.log('Your custom code can now be ran!')
   // Add whatever you want here!
 
 })
@@ -32,6 +27,10 @@ function myButtonFunction() {
 }
 </script>
 ```
+
+The proper way to do this is by using event listeners.
+
+*event listener can be added directly on element, or in wrapper div*
 
 ## Accessing user data
 ```js
