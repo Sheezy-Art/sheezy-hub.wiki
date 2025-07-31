@@ -260,8 +260,8 @@ Available artwork types are as follows:
 | `<audio>` | Audio and music |
 | `<gif>` | Animated GIF (no audio) |
 | `<image>` | Images and photography |
-| `<literature>` | Written word |
-| `<swf>` | Flash/Adobe SWF |
+| `<literature>` | Written words |
+| `<swf>` | Flash / Adobe SWF |
 | `<video>` | Animations, films, and video |
 
 <!-- | `<game>` | HTML5 game artworks (not currently supported) | -->
@@ -276,7 +276,7 @@ One really fun way of finding new artwork is by using Sheezy's **Shuffle Button*
 
 Situated next to the search button, hitting 'Shuffle' will send you to a random artwork. The artwork will conform to your tag exclusions preferences, will honour blocked users and Personas, and will even match whatever you type into the search bar!
 
-Want to see some cool One Piece artwork? Type `#onepiece` into the search bar and hit Shuffle. It's that easy!
+Want to see some cool One Piece artwork? Type [#onepiece](https://sheezy.art/browse?q=%23onepiece) into the search bar and hit 'Shuffle'. It's that easy!
 
 ## Username Icons
 
