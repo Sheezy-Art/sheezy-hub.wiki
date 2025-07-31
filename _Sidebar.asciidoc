@@ -4,6 +4,7 @@
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block[Embed Block]
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Original-Characters[Original Characters]
 . link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Stream-Archive[Stream Archive]
+. link:https://github.com/Sheezy-Art/sheezy-hub/wiki/Official-Accounts[Official Accounts]
 ====
 
 == More
