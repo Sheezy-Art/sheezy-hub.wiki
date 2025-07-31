@@ -1,2 +1,2 @@
 # This feature is not implemented yet.
-<img src="" height="1000px;">
+<img src="" height="1000" alt>
