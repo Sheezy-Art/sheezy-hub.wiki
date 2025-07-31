@@ -258,10 +258,10 @@ Available artwork types are as follows:
 | Search Tag | Artwork Type |
 |-|-|
 | `<audio>` | Audio and music |
-| `<gif>` | Animated GIF (no audio) |
+| `<gif>` | Animated images (no audio) |
 | `<image>` | Images and photography |
 | `<literature>` | Written words |
-| `<swf>` | Flash / Adobe SWF |
+| `<swf>` | Adobe Flash (SWF), powered by [Ruffle](https://ruffle.rs/) |
 | `<video>` | Animations, films, and video |
 
 <!-- | `<game>` | HTML5 game artworks (not currently supported) | -->
