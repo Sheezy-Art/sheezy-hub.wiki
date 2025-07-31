@@ -1,6 +1,8 @@
 # This feature is not implemented yet.
 <img src="" height="1000" alt>
 
+# UserScripts
+
 ## Coding safely
 
 When writing a UserScript, it's important to wait for the page to fully load first. To help you accomplish this, we have provided an event on the `Sheezy` variable that your code can listen to.
