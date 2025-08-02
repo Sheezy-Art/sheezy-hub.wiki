@@ -186,7 +186,7 @@ Dismissing a friend request will hide it for you. The other member will continue
 
 When you send a contact request, your friend will receive a notification with an option to 'Accept' or 'Dismiss' the request. Upon accepting, the 'Private Contact Links' specified in their settings will now show on their profile for you, next to their 'Public Contact Links'.
 
-Dismissing a contact request will hide it for you. The other member will continue to see their request as 'Pending'. You can view your pending incoming contact requests on your [Contact Requests](https://sheezy.art/@me/contacts/contact-requests) page.
+Dismissing a contact request will hide it for you. The other member will continue to see their request as 'Pending'. You can view your pending incoming contact requests on your [Contact Requests](https://sheezy.art/@me/friends/contact-requests) page.
 
 #### A Note on Personas
 
