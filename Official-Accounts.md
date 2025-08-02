@@ -5,6 +5,7 @@ This page lists all official accounts owned by Sheezy.Art on other platforms.
 - [Discord](https://discord.gg/3fKDMFNM3h)
 - [@sheezy.art on Bluesky](https://bsky.app/profile/sheezy.art)
 - [@sheezyart on Twitch](https://www.twitch.tv/sheezyart)
+- [@sheezyart on Picarto](https://picarto.tv/sheezyart)
 - [@Sheezy-Art on GitHub](https://github.com/Sheezy-Art/sheezy-hub)
 - [@sheezy on Ko-Fi](https://ko-fi.com/sheezy)
 - [@sheezy on Patreon](https://patreon.com/sheezy)
