@@ -1,0 +1,5 @@
+- https://github.com/Sheezy-Art/sheezy-hub from footer
+- https://github.com/Sheezy-Art/sheezy-hub/wiki#persona-accounts from https://sheezy.art/subscribe
+- https://github.com/Sheezy-Art/sheezy-hub/issues/489 from https://sheezy.art/@me/account
+- https://github.com/Sheezy-Art/sheezy-hub/wiki#custom-content from custom content block
+- https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block from embed block
