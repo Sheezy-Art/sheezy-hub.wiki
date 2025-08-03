@@ -8,12 +8,13 @@
 This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may not cover everything. If you'd like to contribute, please feel free to open a new [Documentation Update Issue](https://github.com/Sheezy-Art/sheezy-hub/issues/new/choose).
 
 # Index
-- [Image Dimensions](#image-dimensions)
-- [Max Upload Size](#max-upload-size)
-  - [Compression Tools](#compression-tools)
-    - [Online](#online)
-    - [Downloadable](#downloadable)
-- [Video Formats](#video-formats)
+- [Media Uploading](#media-uploading)
+  - [Image Dimensions](#image-dimensions)
+  - [Max Upload Size](#max-upload-size)
+    - [Compression Tools](#compression-tools)
+       - [Online](#online)
+       - [Downloadable](#downloadable)
+  - [Video Formats](#video-formats)
 - [Content Editing](#content-editing)
   - [Markdown](#markdown)
   - [Tone Indicators](#tone-indicators)
@@ -22,6 +23,11 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
   - [Switching to a Persona](#switching-to-a-persona)
 - [Friends & Followers](#friends--followers)
   - [The Relationship Flow](#the-relationship-flow)
+    - [Blocked](#blocked)
+    - [Follower](#follower)
+    - [Mutuals](#mutuals)
+    - [Friends](#friends)
+    - [Contact](#contact)
   - [A Note on Personas](#a-note-on-personas)
 - [Profile Blocks](#profile-blocks)
   - [Custom Content](#custom-content)
@@ -33,7 +39,9 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
   - [Shuffle](#shuffle)
 - [Username Icons](#username-icons)
 
-# Image Dimensions
+# Media Uploading
+
+## Image Dimensions
 
 > [!NOTE]
 > If you upload an image that exceeds the limits, it will be resized automatically.
@@ -43,13 +51,13 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 > [!WARNING]
 > Automatic resizing of animated GIFs is known to cause problems. If you upload an animated GIF and it doesn't look quite right, make sure you're following these limits.
 
-<!-- TODO: i don't think gifs are limited to 4096x4096 -->
+<!-- TODO: i don't think GIFs are limited to 4000x4000 -->
 <!-- TODO: what is the resolution limit for videos? -->
 <!-- TODO: are there limits to video codecs? -->
 
 | Resource Type | Maximum Width (pixels) | Maximum Height (pixels) |
 |-|-|-|
-| **Artwork Image** | `4,096` | `4,096` |
+| **Artwork Image** | `4,000` | `4,000` |
 | **Artwork Thumbnail** | `400` | `400` |
 | **Pinboard Block Background** | `3,840` | `2,160` |
 | **Pinboard Pin** | `400` | `400` |
@@ -60,13 +68,13 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 | **Profile Photo** | `400` | `400` |
 | **Username Decoration** | `64` | `64` |
 
-# Max Upload Size
+## Max Upload Size
 
 The maximum upload size for all files is currently **50 Megabytes**. This applies to **all artwork types** as well as profile photos, background images, etc. If the file you're trying to upload is larger than the limit, it will simply be rejected by the uploader.
 
 If you're struggling to fit your artwork within the filesize limit, you can try compressing it using a relevant compression tool. Some examples of reliable compression tools are as follows.
 
-## Compression Tools
+### Compression Tools
 
 ### Online
 * [Rotato Video Compressor](https://tools.rotato.app/compress)
@@ -79,7 +87,7 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 * [ImageOptim (Image compression for macOS)](https://imageoptim.com/mac)
 * [Handbrake (Multi-platform video conversion and compression)](https://handbrake.fr)
 
-# Video Formats
+## Video Formats
 
 The only supported video format is MP4. WebM and Apple MOV aren't supported at this time.
 
