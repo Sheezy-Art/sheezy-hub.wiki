@@ -220,7 +220,7 @@ The `prose` class will automatically format heading tags (`<h1>`, `<h2>`, etc.) 
 
 ### Embed
 
-This section has moved to [Embed Block](https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block).
+See the page [Embed Block](https://github.com/Sheezy-Art/sheezy-hub/wiki/Embed-Block).
 
 # Search
 
