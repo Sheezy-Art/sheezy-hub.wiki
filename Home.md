@@ -79,7 +79,7 @@ If you're struggling to fit your artwork within the filesize limit, you can try 
 ### Online
 * [Rotato](https://tools.rotato.app/compress) &mdash; Tool with many options to modify videos, processing is done locally
 * [Caesium Image Compressor](https://caesium.app) &mdash; Processing is done locally
-* [FFMPEG Online](https://ffmpeg-online.vercel.app) &mdash; Advanced conversion and compression for images and videos based on [FFMPEG](https://ffmpeg.org/), processing is done locally
+* [FFMpeg Online](https://ffmpeg-online.vercel.app) &mdash; Advanced conversion and compression for images and videos based on [FFMpeg](https://ffmpeg.org/), processing is done locally
 * [Ezgif](https://ezgif.com) &mdash; GIF, animated PNG, WebP, and AVIF files, processing is done in the cloud
 
 ### Downloadable
