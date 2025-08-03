@@ -49,7 +49,7 @@ This wiki aims to be a comprehensive guide on how to use **Sheezy.Art**, but may
 > We recommend exporting images with the appropriate dimensions from the get-go to avoid any quality loss or unexpected scaling from automatic resizing.
 
 > [!WARNING]
-> Automatic resizing of animated GIFs is known to cause problems. If you upload an animated GIF and it doesn't look quite right, make sure you're following these limits.
+> Automatic resizing of animated GIFs is known to cause problems. If you upload an animated GIF and it doesn't look quite right, make sure your image is within these limits.
 
 <!-- TODO: i don't think GIFs are limited to 4000x4000 -->
 <!-- TODO: what is the resolution limit for videos? -->
