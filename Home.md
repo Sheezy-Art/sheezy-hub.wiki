@@ -314,7 +314,7 @@ Below is a list of all available icons, listed in order of tier:
 | VIP | Subscriber tier |
 | Pro | Subscriber tier |
 | Basic | The minimum subscriber tier | 
-| Beta Tester | The minimal icon every user has |
+| Beta Tester | The minimum icon every user has |
 
 <!-- Banned | Rarely used so commenting this out. Account banned for violating our ToC or Rules. -->
 <!-- Nitro Booster | Not implemented. Will be assigned to people who boost our Discord and link their account. -->
