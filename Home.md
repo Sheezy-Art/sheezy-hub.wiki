@@ -196,7 +196,7 @@ When you send a contact request, your friend will receive a notification with an
 
 Dismissing a contact request will hide it for you. The other member will continue to see their request as 'Pending'. You can view your pending incoming contact requests on your [Contact Requests](https://sheezy.art/@me/friends/contact-requests) page.
 
-#### A Note on Personas
+## A Note on Personas
 
 Personas can have their own unique set of friends and followers. These can be between members and other Personas. Note, however, that blocking and contact requests are user-level actions - that is, blocking a user will also block all of their Personas, and Personas cannot be sent contact requests.
 
