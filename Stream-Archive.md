@@ -1,42 +1,45 @@
-- [2nd December 2024](<https://youtu.be/bku4yslBUJY>)
-- [30th November 2024](<https://youtu.be/Ok0mY-qTPJk>)
-- [23rd November 2024](<https://youtu.be/LvPJub302Hc>)
-- [15th November 2024](<https://youtu.be/jZGsEkDcwRY>)
-- [1st November 2024](<https://youtu.be/RVZlVgyKK_0>)
-- [25th October 2024](<https://youtu.be/mae-4VomHmI>)
-- [4th October 2024](<https://youtu.be/pNRIqgOejQI>)
-- [29th September 2024](<https://youtu.be/xdlIxJvBnnU>)
-- [22nd September 2024](<https://youtu.be/7aWvNh4unts>)
-- [15th September 2024](<https://youtu.be/uZVkIbCErks>)
-- [25th August 2024](<https://youtu.be/HJD1-TyGNbQ>)
-- [11th August 2024](<https://youtu.be/gZ4a2od-pUM>)
-- [4th August 2024](<https://youtu.be/nykA2Fi5DL4>)
-- [2nd August 2024](<https://youtu.be/vikcpMJ_V-I>)
-- [28th July 2024](<https://youtu.be/s1cT2uKQ2l4>)
-- [7th July 2024](<https://youtu.be/e-d2hUj0GY0>)
-- [30th June 2024](<https://youtu.be/ogajBo-QYww>)
-- [24th June 2024](<https://youtu.be/ED6PrRLn_IU>)
-- [15th June 2024](<https://youtu.be/nHhcPOZFxjY>)
-- [18th May 2024](<https://youtu.be/EbDHJ8123Dg>)
-- [4th May 2024](<https://youtu.be/Q-qibUaEq5w>)
-- [28th April 2024](<https://youtu.be/PDmaqstmm-E>)
-- [20th April 2024](<https://youtu.be/jQN77Z83FI8>)
-- [13th April 2024](<https://youtu.be/HK5lfp7qy_I>) ([Summary](https://sheezy.art/news/stream-summary-2024-04-13))
-- [6th April 2024](<https://youtu.be/ZjEq_nt_fD0>) ([Summary](https://sheezy.art/news/stream-summary-2024-04-06))
-- [1st April 2024](<https://youtu.be/00OpeOymqYM>)
-- [29th March 2024](<https://youtu.be/7KMtiIT9rP0>) ([Summary](https://sheezy.art/news/stream-summary-2024-03-29))
-- [22nd March 2024](<https://youtu.be/ZGC9rtHjJvo>) ([Summary](https://sheezy.art/news/stream-summary-22nd-march-2024))
-- [15th March 2024](<https://youtu.be/XXVOVZMeDEk>) ([Summary](https://sheezy.art/news/stream-summary-15th-march-2024))
-- [1st March 2024](<https://youtu.be/5NcxZjsoY80>)
-- [23rd February 2024](<https://youtu.be/n-VXyV5AdNw>)
-- [16th February 2024](<https://youtu.be/KHErtiYPSeQ>)
-- [9th February 2024](<https://youtu.be/qNFq8vC8SXI>)
-- [1st February 2024](<https://youtu.be/7YwSAJNZF5M>)
-- [26th January 2024](<https://youtu.be/aSdXkNThl5I>) ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Historic-Stream-Summaries#26th-january-2024))
-- [13th January 2024](<https://youtu.be/Zcco2qLgztw>) ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Historic-Stream-Summaries#13th-january-2024))
-- [6th January 2024](<https://youtu.be/oFLluv3opZs>)
-- [1st January 2024](<https://youtu.be/oZm7FP2XzuM>) ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Historic-Stream-Summaries#1st-january-2024))
-- [16th December 2023](<https://youtu.be/qjfhoBtZboY>)
-- [9th December 2023](<https://youtu.be/cablEoRozm8>)
-- [30th November 2023](<https://youtu.be/-OmKsPx-6sU>)
+> [!NOTE]
+> We're currently migrating to a different video storage service. Historic streams will be available again soon!
+
+- 2nd December 2024
+- 30th November 2024
+- 23rd November 2024
+- 15th November 2024
+- 1st November 2024
+- 25th October 2024
+- 4th October 2024
+- 29th September 2024
+- 22nd September 2024
+- 15th September 2024
+- 25th August 2024
+- 11th August 2024
+- 4th August 2024
+- 2nd August 2024
+- 28th July 2024
+- 7th July 2024
+- 30th June 2024
+- 24th June 2024
+- 15th June 2024
+- 18th May 2024
+- 4th May 2024
+- 28th April 2024
+- 20th April 2024
+- 13th April 2024 ([Summary](https://sheezy.art/news/stream-summary-2024-04-13))
+- 6th April 2024 ([Summary](https://sheezy.art/news/stream-summary-2024-04-06))
+- 1st April 2024
+- 29th March 2024 ([Summary](https://sheezy.art/news/stream-summary-2024-03-29))
+- 22nd March 2024 ([Summary](https://sheezy.art/news/stream-summary-22nd-march-2024))
+- 15th March 2024 ([Summary](https://sheezy.art/news/stream-summary-15th-march-2024))
+- 1st March 2024
+- 23rd February 2024
+- 16th February 2024
+- 9th February 2024
+- 1st February 2024
+- 26th January 2024 ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Historic-Stream-Summaries#26th-january-2024))
+- 13th January 2024 ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Historic-Stream-Summaries#13th-january-2024))
+- 6th January 2024
+- 1st January 2024 ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Historic-Stream-Summaries#1st-january-2024))
+- 16th December 2023
+- 9th December 2023
+- 30th November 2023
 - **1st November 2023** ([Summary](https://github.com/Sheezy-Art/sheezy-hub/wiki/Historic-Stream-Summaries#1st-november-2023))
